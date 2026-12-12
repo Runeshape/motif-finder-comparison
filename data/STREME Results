@@ -1,0 +1,1274 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html
+Subject: STREME Results
+Date: Sat, 05 Dec 2026 19:00:15 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--RxEB1U1pYOBkzXLT8HcxF59GoboCpJVnMjPpzebaWm----"
+
+
+------MultipartBoundary--RxEB1U1pYOBkzXLT8HcxF59GoboCpJVnMjPpzebaWm----
+Content-Type: text/html
+Content-ID: <frame-01CA44D82544A762D9DF339F0FF39A19@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html
+
+<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-41223feb-a6d5-46ba-981b-64f14626f089@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-fab13df4-dab0-4416-a92a-047f33a26a0a@mhtml.blink" />
+    
+    <title>STREME Results</title>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </head>
+  <body data-scrollpad="true">
+    <!--  -->
+    <div id="grey_out_page" class="grey_background" style="display:none;">
+    </div>
+
+    <!-- Help popups -->
+    <div class="pop_content" id="pop_">
+      <p>Help poup.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+
+    <div class="pop_content" id="pop_results_txt">
+      <p>Motifs discovered by STREME in MEME motif format.</p>
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+
+    <div class="pop_content" id="pop_results_xml">
+      <p>STREME results in XML format.</p>
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+    <div class="pop_content_wide" id="pop_sequences">
+      
+        <p>STREME outputs a tab-separated values (TSV) file ('sequences.tsv') containing one line for
+        each sequence with a site whose score passes the motif's match threshold for each motif discovered by STREME.
+        The lines are grouped by motif, and groups are separated by a line
+        starting with the character "#".
+        The first line in the file contains the (tab-separated) names of the fields.
+        The names and meanings of each of the fields are described in the table below.
+        </p>
+        <table class="dark" style="width:100%" border="1">
+          <tbody><tr> <th>field</th> <th>name</th> <th>contents</th> </tr>
+          <tr> <td>1</td> <td>motif_ID</td> <td>
+	The name of the motif uses the IUPAC codes for nucleotides or proteins.
+	Letters representing multiple nucleotides are used in nucleotide motif
+	positions where several nucleotides are favored.
+	The name of the motif is &lt;index&gt;-&lt;consensus&gt;,
+	where &lt;index&gt; is the rank of the motif according to P-value or Score,
+	and &lt;consensus&gt; is an approximation of the motif by an IUPAC sequence.
+    </td> </tr>
+          <tr> <td>2</td> <td>motif_ALT_ID</td> <td>
+	The alternate name of the motif is STREME-&lt;index&gt;,
+	where &lt;index&gt; is the rank of the motif according to P-value or Score.
+    </td> </tr>
+          <tr> <td rowspan="2">3</td> <td>motif_P-value</td> <td>
+        The <i>p</i>-value of the motif based on applying the appropriate statistical test
+        to the test set sequences. It is not adjusted for the number of motifs reported by STREME.
+        <p>
+        If STREME reports a <b>single motif</b>, then 
+        the <i>p</i>-value is an <b>accurate estimate</b> of
+        the statistical significance of the motif as long as the length
+        distributions of the positive and negative sequences are essentially the same.
+	However, if STREME reports more than one motif, the <i>p</i>-value does <b>NOT</b>
+	completely account for multiple testing, and you should use the <i>E</i>-value
+	for assessing whether a motif is truly statistically significant.
+        </p>
+    </td> </tr>
+          <tr>                      <td>motif_Score</td> <td>
+        The Score is the unadjusted <i>p</i>-value of the motif based on the appropriate test
+        applied to the training set sequences.
+        Since the Score is not adjusted for multiple tests, it <b>cannot</b>
+        be used to determine the statistical significance of the motif.
+    </td> </tr>
+          <tr> <td>4</td> <td>seq_ID</td> <td>The name of the sequence.
+            
+        The sequence IDs in the FASTA header lines are used as the source of sequence names. 
+        The sequence ID is the string following the initial '&gt;' up to the first white space character. 
+        If the sequence ID is in an accepted <a href="https://meme-suite.org/meme/doc/fasta-coordinates-format.html">FASTA Coordinates Format</a>
+        (e.g., UCSC or Galaxy format), and you did NOT specify the <code>--no-pgc</code> option, 
+        then the coordinates are removed from the sequence ID to create the sequence name.
+      </td> </tr>
+          <tr> <td>5</td> <td>seq_Score</td> <td>
+	The seq_Score of a sequence is its maximum motif match score over all sequence positions. The motif match score of a position in a sequence is
+	computed by summing the appropriate entry from each column of the
+	position-dependent scoring matrix that represents the motif. 
+     </td> </tr>
+          <tr> <td>5</td> <td>seq_Class</td> <td>Whether the sequence is a true positive, 'tp', or a false positive, 'fp'.</td> </tr>
+          <tr> <td>6</td> <td>is_holdout?</td> <td>Whether the sequence was in the holdout set, '1', or not, '0'.</td> </tr>
+        </tbody></table>
+      
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+    <div class="pop_content_wide" id="pop_sites">
+      
+        <p>STREME outputs a tab-separated values (TSV) file ('sites.tsv') containing one line for
+        each primary sequence site whose score passes the motif's match threshold for each motif discovered by STREME.
+        The lines are grouped by motif, and groups are separated by a line
+        starting with the character "#".
+        The first line in the file contains the (tab-separated) names of the fields.
+        The names and meanings of each of the fields are described in the table below.
+        </p>
+        <table class="dark" style="width:100%" border="1">
+          <tbody><tr> <th>field</th> <th>name</th>       <th>contents</th> </tr>
+          <tr> <td>1</td> <td>motif_ID</td>       <td>
+	The name of the motif uses the IUPAC codes for nucleotides or proteins.
+	Letters representing multiple nucleotides are used in nucleotide motif
+	positions where several nucleotides are favored.
+	The name of the motif is &lt;index&gt;-&lt;consensus&gt;,
+	where &lt;index&gt; is the rank of the motif according to P-value or Score,
+	and &lt;consensus&gt; is an approximation of the motif by an IUPAC sequence.
+    </td> </tr>
+          <tr> <td>2</td> <td>motif_ALT_ID</td>   <td>
+	The alternate name of the motif is STREME-&lt;index&gt;,
+	where &lt;index&gt; is the rank of the motif according to P-value or Score.
+    </td> </tr>
+          <tr> <td>3</td> <td>seq_ID</td> <td>The name of the sequence.
+            
+        The sequence IDs in the FASTA header lines are used as the source of sequence names. 
+        The sequence ID is the string following the initial '&gt;' up to the first white space character. 
+        If the sequence ID is in an accepted <a href="https://meme-suite.org/meme/doc/fasta-coordinates-format.html">FASTA Coordinates Format</a>
+        (e.g., UCSC or Galaxy format), and you did NOT specify the <code>--no-pgc</code> option, 
+        then the coordinates are removed from the sequence ID to create the sequence name,
+	and the starting coordinate given in the sequence ID will be used as the 
+        coordinate of the first position of the sequence. 
+        Otherwise, the coordinate of the first position of the sequence is taken as 1 and the entire
+	sequence ID is used as the sequence name. 
+      </td> </tr>
+          <tr> <td>4</td> <td>site_Start</td>     <td>The starting position of the site in the input sequence (even if the site is on the
+						      reverse complement strand of the input sequence).</td> </tr>
+          <tr> <td>5</td> <td>site_End</td>       <td>The ending position of the site in the sequence.</td> </tr>
+          <tr> <td>6</td> <td>site_Strand</td>    <td>The strand (+/-) of the sequence containing the site 
+						      (or '.' if the alphabet is single-stranded).
+                                                      The value '+' means the input sequence, '-' means its reverse-complement.</td> </tr>
+          <tr> <td>7</td> <td>site_Score</td>     <td>The score of the site is the log of the ratio of the probability of the site
+						      given the motif position-specific frequency matrix over the probability
+						      of the site given the background Markov model.</td></tr>
+          <tr> <td>8</td> <td>site_Sequence</td>  <td>The sequence of the site on the matching strand.</td> </tr>
+        </tbody></table>
+      
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+
+    <div class="pop_content" id="pop_motifs_word">
+      <p>
+	The name of the motif uses the IUPAC codes for nucleotides or proteins.
+	Letters representing multiple nucleotides are used in nucleotide motif
+	positions where several nucleotides are favored.
+	The name of the motif is &lt;index&gt;-&lt;consensus&gt;,
+	where &lt;index&gt; is the rank of the motif according to P-value or Score,
+	and &lt;consensus&gt; is an approximation of the motif by an IUPAC sequence.
+    </p>
+      <p>
+        <a id="doc_alphabets_url" href="https://meme-suite.org/meme/doc/alphabets.html">
+        Read more about the MEME Suite's use of the IUPAC alphabets.
+        </a>
+        
+      </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motifs_logo">
+      <p>
+	The sequence logo of the motif.
+	  The rules for construction logos are given in
+	  the <i>Description</i> section of the documentation for the MEME Suite utility
+          <a href="https://meme-suite.org/meme/doc/ceqlogo.html#description">ceqlogo</a>.
+      </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motifs_rc_logo">
+      <p>
+	The sequence logo of the reverse complement motif.
+	  The rules for construction logos are given in
+	  the <i>Description</i> section of the documentation for the MEME Suite utility
+          <a href="https://meme-suite.org/meme/doc/ceqlogo.html#description">ceqlogo</a>.
+      </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_more">
+      <p>
+	Click on the blue symbol below to reveal detailed information about the motif.
+      </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_submit_dl">
+      <p>
+	Click on the blue symbol below to reveal options allowing you
+	  to submit this motif to another MEME Suite motif analysis program, to download this
+	  motif in various text formats, or to download a sequence "logo" of
+	  this motif PNG or EPS format.</p>
+	  <h5>Supported Programs</h5>
+	  <dl>
+	    <dt>Tomtom</dt>
+	    <dd>Tomtom is a tool for searching for similar known motifs.
+	      [<a href="https://meme-suite.org/meme/doc/tomtom.html?man_type=web">manual</a>]</dd>
+	    <dt>MAST</dt>
+	    <dd>MAST is a tool for searching biological sequence databases for
+	      sequences that contain one or more of a group of known motifs.
+	      [<a href="https://meme-suite.org/meme/doc/mast.html?man_type=web">manual</a>]</dd>
+	    <dt>FIMO</dt>
+	    <dd>FIMO is a tool for searching biological sequence databases for
+	      sequences that contain one or more known motifs.
+	      [<a href="https://meme-suite.org/meme/doc/fimo.html?man_type=web">manual</a>]</dd>
+	    <dt>GOMo</dt>
+	    <dd>GOMo is a tool for identifying possible roles (Gene Ontology
+	      terms) for DNA binding motifs.
+	      [<a href="https://meme-suite.org/meme/doc/gomo.html?man_type=web">manual</a>]</dd>
+	    <dt>SpaMo</dt>
+	    <dd>SpaMo is a tool for inferring possible transcription factor
+	      complexes by finding motifs with enriched spacings.
+	      [<a href="https://meme-suite.org/meme/doc/spamo.html?man_type=web">manual</a>]</dd>
+	  </dl>
+      <p></p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_site_distr">
+      <p>
+        This plot shows the positional distribution of the best match to the motif in the positive training sequences. 
+        Only matches with scores at least the  score threshold are considered.
+        The plot is smoothed with a triangular function whose width is 5% of the maximum positive training sequence length.
+        The position of the dotted vertical line indicates whether the sequences were
+	aligned on their left ends, centers, or right ends, respectively.  
+      </p>
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_site_hist">
+      <p>
+        This histogram shows the distribution of the <b>number</b> of matches to the motif in the positive training sequences with at least one match.
+        Only matches with scores at least the  score threshold are considered.
+      </p>
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_sites">
+      <p>The number of positive sequences matching the motif (percentage).</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_train_pos_ratio">
+      <p>The number of training set positive sequences matching the motif / the number of training set positive sequences.</p>
+      <p>Note these counts are made after erasing sites that match previously
+        found motifs.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_train_positives">
+      <p>The number of training set positive sequences matching the motif.</p>
+      <p>Note these counts are made after erasing sites that match previously
+        found motifs.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_train_negatives">
+      <p>The number of training set negative sequences matching the motif / the number of training set negative sequences.</p>
+      <p>Note these counts are made after erasing sites that match previously
+        found motifs.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_test_pos_ratio">
+      <p>The number test set positive sequences matching the motif / the number of test set positive sequences.</p>
+      <p>Note these counts are made after erasing sites that match previously
+        found motifs.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_test_positives">
+      <p>The number of test set positive sequences matching the motif.</p>
+      <p>Note these counts are made after erasing sites that match previously
+        found motifs.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_test_negatives">
+      <p>The number of test set negative sequences matching the motif / the number of test set negative  sequences.</p>
+      <p>Note these counts are made after erasing sites that match previously
+        found motifs.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_train_dtc">
+      <p>The mean distance from the center of the best match to the sequence center,
+        averaged over all training set sequences with a match.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_test_dtc">
+      <p>The mean distance from the center of the best match to the sequence center,
+        averaged over all test set sequences with a match.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_train_pvalue">
+      <p>
+        The Score is the unadjusted <i>p</i>-value of the motif based on the appropriate test
+        applied to the training set sequences.
+        Since the Score is not adjusted for multiple tests, it <b>cannot</b>
+        be used to determine the statistical significance of the motif.
+    </p>
+      <p>For determining if a motif is statistically significant, you should use the
+        value in the E-value column.  If there is no E-value column, that
+	means that either the positive or negative hold-out set would have been too small 
+	(fewer than 5 sequences).
+        For very small sequence sets, it is not practical for STREME to compute an accurate <i>E</i>-value.  
+        In that case, you can determine if your motif is significant by running STREME twenty or more
+	times on shuffled versions of your positive dataset,
+        and seeing if the Score is always <b>larger</b> than the Score using the original sequences.
+        You can make shuffled sequence datasets using the MEME Suite command-line utility 
+        <a id="doc_fasta-shuffle-letters_url" href="https://meme-suite.org/meme/doc/fasta-shuffle-letters.html">fasta-shuffle-letters</a>) if you
+        have installed the MEME Suite on your own computer.
+      </p>
+      <p>The statistical test used in computing the Score is either the Fisher Exact Test,
+	the Binomial Test, or the Cumulative Bates distribution.  (See <a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#inputs_sec">Inputs and Settings</a> 
+        for the particular test being used.)  The Fisher Exact Test and the Binomial Test both
+        estimate the enrichment of the motif in the positive sequences compared to the
+        the negative sequences. 
+        (The Binomial Test is used when the positive and negative sequences have different average lengths.) 
+        The Cumulative Bates distribution measures the tendency
+        of motif to be near the center of the input sequences.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    
+    <div class="pop_content" id="pop_motif_test_pvalue">
+      <p>
+        The <i>p</i>-value of the motif based on applying the appropriate statistical test
+        to the test set sequences. It is not adjusted for the number of motifs reported by STREME.
+        </p><p>
+        If STREME reports a <b>single motif</b>, then 
+        the <i>p</i>-value is an <b>accurate estimate</b> of
+        the statistical significance of the motif as long as the length
+        distributions of the positive and negative sequences are essentially the same.
+	However, if STREME reports more than one motif, the <i>p</i>-value does <b>NOT</b>
+	completely account for multiple testing, and you should use the <i>E</i>-value
+	for assessing whether a motif is truly statistically significant.
+        </p>
+    <p></p>
+      <p>The statistical test used in computing the <i>p</i>-value is either the Fisher Exact Test,
+	the Binomial Test, or the Cumulative Bates distribution.  (See <a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#inputs_sec">Inputs and Settings</a> 
+        at the bottom of this document for the particular test being used.)  
+        The Fisher Exact Test and the Binomial Test both
+        measure the enrichment of the motif in the positive test sequences compared to the
+        the negative test sequences. 
+        (The Binomial Test is used when the positive and negative sequences have different average lengths.) 
+        The Cumulative Bates distribution measures the tendency
+        of motif to be near the center of the sequences.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_test_evalue">
+      <p>
+        The <i>E</i>-value is an <b>accurate estimate</b> of
+        the statistical significance of the motif as long as the length
+        distributions of the positive and negative sequences are essentially the same.
+        The <i>E</i>-value is the <i>p</i>-value multiplied by the number of motifs reported by STREME.  
+        It is an estimate of the number of motifs that would be found with enrichment
+	as high as this motif in shuffled versions of your positive sequences.
+    </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_motif_match_threshold">
+      <p>The score threshold for determining if a potential site is a match
+	to the motif.  The same threshold is applied when determining matches in
+	the training and test sequences.  The threshold is in bits.
+      </p>
+      <p>The match score of a position in a sequence is determined by converting
+	the motif to a base-2 log-odds matrix using the formula log2(prob[a][i]/background[a]).
+        Here, prob[a][i] is the probability of the letter 'a' at position 'i' of the motif,
+	and background[a] is the probability of the letter 'a' according to the background.
+      </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_seq_source">
+      <p>The names of the files containing the positive (primary)
+	and negative (control) sequences input to STREME.
+      </p>
+      <p>
+	If you did not provide a file containing the negative (e.g., control)
+        sequences, STREME created them using N-order shuffling.
+        0-order shuffling preserves 1-mer frequencies (i.e., the letter frequencies),
+        1-order shuffling preserves 2-mer frequencies, etc.
+      </p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_seq_alph">
+      <p>The name of the alphabet of the sequences.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_seq_count">
+      <p>The number of sequences.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+    <div class="pop_content" id="pop_total_size">
+      <p>The total length of the sequences.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+
+    <div class="pop_content" id="pop_alph_name">
+      <p>The name of the alphabet symbol.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+
+    <div class="pop_content" id="pop_alph_freq">
+      <p>The frequency of the alphabet symbol in the negative sequences.</p>
+      <div class="pop_close">[<a>close</a> ]</div>
+    </div>
+
+    <div class="pop_content" id="pop_alph_bg">
+      <p>The frequency of the alphabet symbol as defined by the background model.</p>
+      <div style="float:right; bottom:0px;">[
+        <a>close</a> ]</div>
+    </div>
+
+    <!-- templates -->
+
+    <div class="template box expanded_motif" id="tmpl_motif_expanded">
+      <div>
+        <span class="tvar_logo"></span>
+        <span class="tvar_rclogo"></span>
+      </div>
+      <h4>Details</h4>
+      <table class="details">
+        <thead>
+          <tr>
+            <th class="match_count de_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_pos_ratio" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_positives" tabindex="0"></div></th>
+            <th class="match_count de_col">Train Negatives&nbsp;<div class="help active" data-topic="pop_motif_train_negatives" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train DTC&nbsp;<div class="help active" data-topic="pop_motif_train_dtc" tabindex="0"></div></th>
+            <th class="motif_score">Score&nbsp;<div class="help active" data-topic="pop_motif_train_pvalue" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_pos_ratio" tabindex="0"></div></th>
+	    <th class="match_count cd_col test_seq_col hide_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_positives" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Negatives&nbsp;<div class="help active" data-topic="pop_motif_test_negatives" tabindex="0"></div></th>
+            <th class="motif_dtc cd_col test_seq_col hide_col">Test DTC&nbsp;<div class="help active" data-topic="pop_motif_test_dtc" tabindex="0"></div></th>
+	    <th class="motif_pvalue test_seq_col">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th>
+	    <th class="match_threshold">Match Threshold&nbsp;<div class="help active" data-topic="pop_motif_match_threshold" tabindex="0"></div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="match_count de_col">
+              <span class="tvar_train_p"></span> / <span class="tvar_train_p_total"></span>
+              (<span class="tvar_train_pos_ratio"></span>)
+            </td>
+            <td class="match_count de_col">
+              <span class="tvar_train_n"></span> / <span class="tvar_train_n_total"></span>
+              (<span class="tvar_train_neg_ratio"></span>)
+            </td>
+            <td class="match_count cd_col hide_col">
+              <span class="tvar_train_p_cd"></span>
+            </td>
+            <td class="motif_dtc cd_col hide_col">
+              <span class="tvar_train_dtc"></span>
+            </td>
+            <td class="tvar_train_pvalue motif_score"></td>
+
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_p"></span> / <span class="tvar_test_p_total"></span>
+	      (<span class="tvar_test_pos_ratio"></span>)
+	    </td>
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_n"></span> / <span class="tvar_test_n_total"></span>
+	      (<span class="tvar_test_neg_ratio"></span>)
+	    </td>
+            <td class="match_count cd_col test_seq_col hide_col">
+              <span class="tvar_test_p_cd"></span>
+            </td>
+            <td class="motif_dtc cd_col test_seq_col hide_col">
+              <span class="tvar_test_dtc"></span> 
+            </td>
+	    <td class="tvar_test_pvalue motif_pvalue test_seq_col"></td>
+	    <td class="tvar_match_threshold match_threshold"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="tab_submit_or_download_motif">
+    <div class="popup_wrapper">
+      <div class="popup" style="display:none; top: -150px;" id="download">
+	<div>
+	  <div style="float:right; ">
+	    <div id="outpop_close" class="close" tabindex="0">x</div>
+	  </div>
+	  <h2 class="mainh" style="margin:0; padding:0;">Submit or Download</h2>
+	  <div style="clear:both"></div>
+	</div>
+	<div style="height:100px">
+	  <div style="float:right; width: 30px;">
+	    <div id="outpop_prev" class="navarrow" tabindex="0">
+	      <span class="inactive">⇧</span><span class="active">⬆</span>
+	    </div>
+	    <div id="outpop_num" class="navnum"></div>
+	    <div id="outpop_next" class="navarrow" tabindex="0">
+	      <span class="inactive">⇩</span><span class="active">⬇</span>
+	    </div>
+	  </div>
+	  <div id="logo_box" style="height: 100px; margin-right: 40px;">
+	    <canvas id="outpop_logo" height="100" width="250"></canvas>
+	    <canvas id="outpop_logo_rc" height="100" width="250"></canvas>
+	  </div>
+	</div>
+	<!-- tabs start -->
+	<div class="tabArea top">
+	  <span id="outpop_tab_1" class="tab">Submit Motif</span><span id="outpop_tab_2" class="tab middle">Download Motif</span><span id="outpop_tab_3" class="tab middle">Download Logo</span>
+	</div>
+	<div class="tabMain top">
+	  <!-- Submit to another program -->
+	  <div id="outpop_pnl_1">
+	    <h4 class="compact">Submit to program</h4>
+	    <table id="programs" class="programs">
+	      <tbody><tr>
+		<td><input type="radio" name="program" value="tomtom" id="submit_tomtom"></td>
+		<td><label for="submit_tomtom">Tomtom</label></td>
+		<td><label for="submit_tomtom">Find similar motifs in
+		    published libraries or a library you supply.</label></td>
+	      </tr>
+	      <tr>
+		<td><input type="radio" name="program" value="fimo" id="submit_fimo"></td>
+		<td><label for="submit_fimo">FIMO</label></td>
+		<td><label for="submit_fimo">Find motif occurrences in
+		    sequence data.</label></td>
+	      </tr>
+	      <tr>
+		<td><input type="radio" name="program" value="mast" id="submit_mast"></td>
+		<td><label for="submit_mast">MAST</label></td>
+		<td><label for="submit_mast">Rank sequences by affinity to
+		    groups of motifs.</label></td>
+	      </tr>
+	      <tr class="dna_only">
+		<td><input type="radio" name="program" value="gomo" id="submit_gomo"></td>
+		<td><label for="submit_gomo">GOMo</label></td>
+		<td><label for="submit_gomo">Identify possible roles (Gene
+		    Ontology terms) for motifs.</label></td>
+	      </tr>
+	      <tr class="dna_only">
+		<td><input type="radio" name="program" value="spamo" id="submit_spamo"></td>
+		<td><label for="submit_spamo">SpaMo</label></td>
+		<td><label for="submit_spamo">Find other motifs that are
+		    enriched at specific close spacings which might imply the existence of a complex.</label></td>
+	      </tr>
+	    </tbody></table>
+	  </div>
+	  <!-- download text format  -->
+	  <div id="outpop_pnl_2">
+	    <div>
+	      <label for="text_format">Format:</label>
+	      <select id="text_format">
+		<option value="0">Count Matrix</option>
+		<option value="1">Probability Matrix</option>
+		<option value="2">Minimal MEME</option> 
+	      </select>
+	    </div>
+	    <textarea id="outpop_text" name="content" style="width:99%; white-space: pre; word-wrap: normal; overflow-x: scroll;" rows="8" readonly="readonly" wrap="off"></textarea>
+	    <a id="outpop_text_dl" download="meme.txt" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html"></a>
+	  </div>
+	  <!-- download logo format -->
+	  <div id="outpop_pnl_3">
+	    <form id="logo_form" method="post" action="https://meme-suite.org/meme/utilities/generate_logo">
+	      
+	      
+	      
+	      <table>
+		<tbody><tr>
+		  <td><label for="logo_format">Format:</label></td>
+		  <td>
+		    <select id="logo_format" name="png">
+		      <option value="1">PNG (for web)</option>
+		      <option value="0">EPS (for publication)</option>
+		    </select>
+		  </td>
+		</tr>
+		<tr>
+		  <td><label for="logo_rc">Orientation:</label></td>
+		  <td>
+		    <select id="logo_rc" name="rc1">
+		      <option value="0">Normal</option>
+		      <option value="1" id="logo_rc_option">Reverse Complement</option>
+		    </select>
+		  </td>
+		</tr>
+		<tr>
+		  <td><label for="logo_ssc">Small Sample Correction:</label></td>
+		  <td>
+		    
+		    <select id="logo_ssc" name="ssc">
+		      <option value="0">Off</option>
+		      <option value="1">On</option>
+		    </select>
+		  </td>
+		</tr>
+		<tr>
+		  <td><label for="logo_width">Width:</label></td>
+		  <td>
+		    <input type="text" id="logo_width" size="4" placeholder="default" name="width">&nbsp;cm
+		  </td>
+		</tr>
+		<tr>
+		  <td><label for="logo_height">Height:</label></td>
+		  <td>
+		    <input type="text" id="logo_height" size="4" placeholder="default" name="height">&nbsp;cm
+		  </td>
+		</tr>
+	      </tbody></table>
+	    </form>
+	  </div>
+	  <!-- Buttons -->
+	  <div>
+	    <div style="float:left;">
+	      <input type="button" id="outpop_do" value="Submit">
+	    </div>
+	    <div style="float:right;">
+	      <input id="outpop_cancel" type="button" value="Cancel">
+	    </div>
+	    <div style="clear:both;"></div>
+	  </div>
+	</div>
+      </div>
+    </div>
+  </div>
+    
+
+    <!-- Page starts here -->
+    <div id="top" class="pad1">
+      <div class="prog_logo big">
+        <img src="data:image/png;base64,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" alt="STREME Logo">
+        <h1>STREME </h1>
+        <h2>Sensitive, Thorough, Rapid, Enriched Motif Elicitation</h2>
+      </div>
+      <p class="spaced">
+        For further information on how to interpret these results please access
+        <a href="https://meme-suite.org/meme/doc/streme.html">https://meme-suite.org/meme/doc/streme.html</a>. <br>
+        To get a copy of the MEME software please access 
+        <a href="https://meme-suite.org/">https://meme-suite.org</a>.
+      </p>
+      <p id="citation"> If you use STREME in your research, please cite the following paper:<br>
+        <span class="citation">
+          Timothy L. Bailey,
+          "STREME: accurate and versatile sequence motif discovery",
+          <i>Bioinformatics</i>, Mar. 24, 2021.
+          <a href="https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btab203/6184861">[full text]</a>
+        </span>
+      </p>
+    </div>
+    <!-- navigation -->
+    <div class="pad2">
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#motifs_sec">Discovered Motifs</a>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#inputs_sec">Inputs &amp; Settings</a>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#info_sec">Program Information</a>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.txt">Motifs in MEME Text Format</a>&nbsp;<span id="results_txt_help"><div class="help active" data-topic="pop_results_txt" tabindex="0"></div></span>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/sequences.tsv">Matching Sequences</a>&nbsp;<span id="sequences_help"><div class="help active" data-topic="pop_sequences" tabindex="0"></div></span>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/sites.tsv">Matching Sites</a>&nbsp;<span id="sites_help"><div class="help active" data-topic="pop_sites" tabindex="0"></div></span>
+      &nbsp;&nbsp;|&nbsp;&nbsp;
+      <a class="jump" href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.xml">Results in XML Format</a>&nbsp;<span id="results_xml_help"><div class="help active" data-topic="pop_results_xml" tabindex="0"></div></span>
+      
+    </div>
+    <!-- alert the user when their browser is not up to the task -->
+    
+    <h1 id="html5_warning" style="color:red; display:none;">Your browser does not support canvas!</h1>
+    
+    <!-- description -->
+    <!-- write out the job description -->
+    <span id="ins_desc"></span>
+    
+    <!-- motifs -->
+    <div id="motifs_sec" class="header">
+      <h2>Discovered Motifs</h2>
+      <span><a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#inputs_sec">Next</a>&nbsp;<a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#">Top</a></span>
+    </div>
+    <div id="motifs" class="box"><table><thead><tr class="more"><th class="motif_word">Motif&nbsp;<div class="help active" data-topic="pop_motifs_word" tabindex="0"></div></th><th class="motif_logo">Logo&nbsp;<div class="help active" data-topic="pop_motifs_logo" tabindex="0"></div></th><th class="motif_logo">RC Logo&nbsp;<div class="help active" data-topic="pop_motifs_rc_logo" tabindex="0"></div></th><th class="motif_pvalue">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th><th class="motif_evalue">E-value&nbsp;<div class="help active" data-topic="pop_motif_test_evalue" tabindex="0"></div></th><th class="motif_sites">Sites&nbsp;<div class="help active" data-topic="pop_motif_sites" tabindex="0"></div></th><th class="motif_more">More&nbsp;<div class="help active" data-topic="pop_more" tabindex="0"></div></th><th class="motif_submit">Submit/Download&nbsp;<div class="help active" data-topic="pop_submit_dl" tabindex="0"></div></th><th class="col_distribution">Positional Distribution&nbsp;<div class="help active" data-topic="pop_site_distr" tabindex="0"></div></th><th class="col_histogram">Matches per Sequence&nbsp;<div class="help active" data-topic="pop_site_hist" tabindex="0"></div></th></tr></thead><tbody class="collapsed"><tr id="1-TCGATGACGTCA"><td class="motif_word">1-TCGATGACGTCA</td><td class="motif_logo"><canvas height="50" width="160" class="normal_logo"></canvas></td><td class="motif_logo"><canvas height="50" width="160" class="flipped_logo"></canvas></td><td class="motif_pvalue">5.4e-006</td><td class="motif_evalue">2.2e-005</td><td class="motif_sites">100 (100.0%)</td><td class="motif_more"><div tabindex="0" class="sym_btn" title="Show more information."><span><span><span class="less">↧</span><span class="more">↥</span></span></span></div></td><td class="motif_submit"><div tabindex="0" class="sym_btn" title="Submit the motif to another MEME Suite program or download it."><span>⇢</span></div></td><td class="col_distribution"><canvas title="Distribution of best motif sites in sequences." width="200" height="90"></canvas></td><td class="col_histogram"><canvas width="200" height="115"></canvas></td></tr><tr class="more"><td colspan="7"><div class="box expanded_motif" id="">
+      <div>
+        <span class="tvar_logo"><canvas height="150" width="482" class="normal_logo"></canvas></span>
+        <span class="tvar_rclogo"><canvas height="150" width="482" class="flipped_logo"></canvas></span>
+      </div>
+      <h4>Details</h4>
+      <table class="details">
+        <thead>
+          <tr>
+            <th class="match_count de_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_pos_ratio" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_positives" tabindex="0"></div></th>
+            <th class="match_count de_col">Train Negatives&nbsp;<div class="help active" data-topic="pop_motif_train_negatives" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train DTC&nbsp;<div class="help active" data-topic="pop_motif_train_dtc" tabindex="0"></div></th>
+            <th class="motif_score">Score&nbsp;<div class="help active" data-topic="pop_motif_train_pvalue" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_pos_ratio" tabindex="0"></div></th>
+	    <th class="match_count cd_col test_seq_col hide_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_positives" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Negatives&nbsp;<div class="help active" data-topic="pop_motif_test_negatives" tabindex="0"></div></th>
+            <th class="motif_dtc cd_col test_seq_col hide_col">Test DTC&nbsp;<div class="help active" data-topic="pop_motif_test_dtc" tabindex="0"></div></th>
+	    <th class="motif_pvalue test_seq_col">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th>
+	    <th class="match_threshold">Match Threshold&nbsp;<div class="help active" data-topic="pop_motif_match_threshold" tabindex="0"></div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="match_count de_col">
+              <span class="tvar_train_p">90</span> / <span class="tvar_train_p_total">90</span>
+              (<span class="tvar_train_pos_ratio">100.0%</span>)
+            </td>
+            <td class="match_count de_col">
+              <span class="tvar_train_n">0</span> / <span class="tvar_train_n_total">90</span>
+              (<span class="tvar_train_neg_ratio">0.0%</span>)
+            </td>
+            <td class="match_count cd_col hide_col">
+              <span class="tvar_train_p_cd">90</span>
+            </td>
+            <td class="motif_dtc cd_col hide_col">
+              <span class="tvar_train_dtc">-1</span>
+            </td>
+            <td class="tvar_train_pvalue motif_score">1.1e-053</td>
+
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_p">10</span> / <span class="tvar_test_p_total">10</span>
+	      (<span class="tvar_test_pos_ratio">100.0%</span>)
+	    </td>
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_n">0</span> / <span class="tvar_test_n_total">10</span>
+	      (<span class="tvar_test_neg_ratio">0.0%</span>)
+	    </td>
+            <td class="match_count cd_col test_seq_col hide_col">
+              <span class="tvar_test_p_cd">10</span>
+            </td>
+            <td class="motif_dtc cd_col test_seq_col hide_col">
+              <span class="tvar_test_dtc">-1</span> 
+            </td>
+	    <td class="tvar_test_pvalue motif_pvalue test_seq_col">5.4e-006</td>
+	    <td class="tvar_match_threshold match_threshold">18.5494</td>
+          </tr>
+        </tbody>
+      </table>
+    </div></td></tr><tr class="more"><th class="motif_word">Motif&nbsp;<div class="help active" data-topic="pop_motifs_word" tabindex="0"></div></th><th class="motif_logo">Logo&nbsp;<div class="help active" data-topic="pop_motifs_logo" tabindex="0"></div></th><th class="motif_logo">RC Logo&nbsp;<div class="help active" data-topic="pop_motifs_rc_logo" tabindex="0"></div></th><th class="motif_pvalue">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th><th class="motif_evalue">E-value&nbsp;<div class="help active" data-topic="pop_motif_test_evalue" tabindex="0"></div></th><th class="motif_sites">Sites&nbsp;<div class="help active" data-topic="pop_motif_sites" tabindex="0"></div></th><th class="motif_more">More&nbsp;<div class="help active" data-topic="pop_more" tabindex="0"></div></th><th class="motif_submit">Submit/Download&nbsp;<div class="help active" data-topic="pop_submit_dl" tabindex="0"></div></th><th class="col_distribution">Positional Distribution&nbsp;<div class="help active" data-topic="pop_site_distr" tabindex="0"></div></th><th class="col_histogram">Matches per Sequence&nbsp;<div class="help active" data-topic="pop_site_hist" tabindex="0"></div></th></tr></tbody><tbody class="collapsed"><tr id="2-CWCAGGAG"><td class="motif_word">2-CWCAGGAG</td><td class="motif_logo"><canvas height="50" width="113" class="normal_logo"></canvas></td><td class="motif_logo"><canvas height="50" width="113" class="flipped_logo"></canvas></td><td class="motif_pvalue">5.0e-001</td><td class="motif_evalue">2.0e+000</td><td class="motif_sites">22 (22.0%)</td><td class="motif_more"><div tabindex="0" class="sym_btn" title="Show more information."><span><span><span class="less">↧</span><span class="more">↥</span></span></span></div></td><td class="motif_submit"><div tabindex="0" class="sym_btn" title="Submit the motif to another MEME Suite program or download it."><span>⇢</span></div></td><td class="col_distribution"><canvas title="Distribution of best motif sites in sequences." width="200" height="90"></canvas></td><td class="col_histogram"><canvas width="200" height="115"></canvas></td></tr><tr class="more"><td colspan="7"><div class="box expanded_motif" id="">
+      <div>
+        <span class="tvar_logo"><canvas height="150" width="340" class="normal_logo"></canvas></span>
+        <span class="tvar_rclogo"><canvas height="150" width="340" class="flipped_logo"></canvas></span>
+      </div>
+      <h4>Details</h4>
+      <table class="details">
+        <thead>
+          <tr>
+            <th class="match_count de_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_pos_ratio" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_positives" tabindex="0"></div></th>
+            <th class="match_count de_col">Train Negatives&nbsp;<div class="help active" data-topic="pop_motif_train_negatives" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train DTC&nbsp;<div class="help active" data-topic="pop_motif_train_dtc" tabindex="0"></div></th>
+            <th class="motif_score">Score&nbsp;<div class="help active" data-topic="pop_motif_train_pvalue" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_pos_ratio" tabindex="0"></div></th>
+	    <th class="match_count cd_col test_seq_col hide_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_positives" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Negatives&nbsp;<div class="help active" data-topic="pop_motif_test_negatives" tabindex="0"></div></th>
+            <th class="motif_dtc cd_col test_seq_col hide_col">Test DTC&nbsp;<div class="help active" data-topic="pop_motif_test_dtc" tabindex="0"></div></th>
+	    <th class="motif_pvalue test_seq_col">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th>
+	    <th class="match_threshold">Match Threshold&nbsp;<div class="help active" data-topic="pop_motif_match_threshold" tabindex="0"></div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="match_count de_col">
+              <span class="tvar_train_p">21</span> / <span class="tvar_train_p_total">90</span>
+              (<span class="tvar_train_pos_ratio">23.3%</span>)
+            </td>
+            <td class="match_count de_col">
+              <span class="tvar_train_n">2</span> / <span class="tvar_train_n_total">90</span>
+              (<span class="tvar_train_neg_ratio">2.2%</span>)
+            </td>
+            <td class="match_count cd_col hide_col">
+              <span class="tvar_train_p_cd">21</span>
+            </td>
+            <td class="motif_dtc cd_col hide_col">
+              <span class="tvar_train_dtc">-1</span>
+            </td>
+            <td class="tvar_train_pvalue motif_score">1.1e-005</td>
+
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_p">1</span> / <span class="tvar_test_p_total">10</span>
+	      (<span class="tvar_test_pos_ratio">10.0%</span>)
+	    </td>
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_n">0</span> / <span class="tvar_test_n_total">10</span>
+	      (<span class="tvar_test_neg_ratio">0.0%</span>)
+	    </td>
+            <td class="match_count cd_col test_seq_col hide_col">
+              <span class="tvar_test_p_cd">1</span>
+            </td>
+            <td class="motif_dtc cd_col test_seq_col hide_col">
+              <span class="tvar_test_dtc">-1</span> 
+            </td>
+	    <td class="tvar_test_pvalue motif_pvalue test_seq_col">5.0e-001</td>
+	    <td class="tvar_match_threshold match_threshold">8.10146</td>
+          </tr>
+        </tbody>
+      </table>
+    </div></td></tr><tr class="more"><th class="motif_word">Motif&nbsp;<div class="help active" data-topic="pop_motifs_word" tabindex="0"></div></th><th class="motif_logo">Logo&nbsp;<div class="help active" data-topic="pop_motifs_logo" tabindex="0"></div></th><th class="motif_logo">RC Logo&nbsp;<div class="help active" data-topic="pop_motifs_rc_logo" tabindex="0"></div></th><th class="motif_pvalue">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th><th class="motif_evalue">E-value&nbsp;<div class="help active" data-topic="pop_motif_test_evalue" tabindex="0"></div></th><th class="motif_sites">Sites&nbsp;<div class="help active" data-topic="pop_motif_sites" tabindex="0"></div></th><th class="motif_more">More&nbsp;<div class="help active" data-topic="pop_more" tabindex="0"></div></th><th class="motif_submit">Submit/Download&nbsp;<div class="help active" data-topic="pop_submit_dl" tabindex="0"></div></th><th class="col_distribution">Positional Distribution&nbsp;<div class="help active" data-topic="pop_site_distr" tabindex="0"></div></th><th class="col_histogram">Matches per Sequence&nbsp;<div class="help active" data-topic="pop_site_hist" tabindex="0"></div></th></tr></tbody><tbody class="collapsed"><tr id="3-AAATAACC"><td class="motif_word">3-AAATAACC</td><td class="motif_logo"><canvas height="50" width="113" class="normal_logo"></canvas></td><td class="motif_logo"><canvas height="50" width="113" class="flipped_logo"></canvas></td><td class="motif_pvalue">1.0e+000</td><td class="motif_evalue">4.0e+000</td><td class="motif_sites">20 (20.0%)</td><td class="motif_more"><div tabindex="0" class="sym_btn" title="Show more information."><span><span><span class="less">↧</span><span class="more">↥</span></span></span></div></td><td class="motif_submit"><div tabindex="0" class="sym_btn" title="Submit the motif to another MEME Suite program or download it."><span>⇢</span></div></td><td class="col_distribution"><canvas title="Distribution of best motif sites in sequences." width="200" height="90"></canvas></td><td class="col_histogram"><canvas width="200" height="115"></canvas></td></tr><tr class="more"><td colspan="7"><div class="box expanded_motif" id="">
+      <div>
+        <span class="tvar_logo"><canvas height="150" width="340" class="normal_logo"></canvas></span>
+        <span class="tvar_rclogo"><canvas height="150" width="340" class="flipped_logo"></canvas></span>
+      </div>
+      <h4>Details</h4>
+      <table class="details">
+        <thead>
+          <tr>
+            <th class="match_count de_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_pos_ratio" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_positives" tabindex="0"></div></th>
+            <th class="match_count de_col">Train Negatives&nbsp;<div class="help active" data-topic="pop_motif_train_negatives" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train DTC&nbsp;<div class="help active" data-topic="pop_motif_train_dtc" tabindex="0"></div></th>
+            <th class="motif_score">Score&nbsp;<div class="help active" data-topic="pop_motif_train_pvalue" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_pos_ratio" tabindex="0"></div></th>
+	    <th class="match_count cd_col test_seq_col hide_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_positives" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Negatives&nbsp;<div class="help active" data-topic="pop_motif_test_negatives" tabindex="0"></div></th>
+            <th class="motif_dtc cd_col test_seq_col hide_col">Test DTC&nbsp;<div class="help active" data-topic="pop_motif_test_dtc" tabindex="0"></div></th>
+	    <th class="motif_pvalue test_seq_col">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th>
+	    <th class="match_threshold">Match Threshold&nbsp;<div class="help active" data-topic="pop_motif_match_threshold" tabindex="0"></div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="match_count de_col">
+              <span class="tvar_train_p">20</span> / <span class="tvar_train_p_total">90</span>
+              (<span class="tvar_train_pos_ratio">22.2%</span>)
+            </td>
+            <td class="match_count de_col">
+              <span class="tvar_train_n">0</span> / <span class="tvar_train_n_total">90</span>
+              (<span class="tvar_train_neg_ratio">0.0%</span>)
+            </td>
+            <td class="match_count cd_col hide_col">
+              <span class="tvar_train_p_cd">20</span>
+            </td>
+            <td class="motif_dtc cd_col hide_col">
+              <span class="tvar_train_dtc">-1</span>
+            </td>
+            <td class="tvar_train_pvalue motif_score">2.9e-007</td>
+
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_p">0</span> / <span class="tvar_test_p_total">10</span>
+	      (<span class="tvar_test_pos_ratio">0.0%</span>)
+	    </td>
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_n">0</span> / <span class="tvar_test_n_total">10</span>
+	      (<span class="tvar_test_neg_ratio">0.0%</span>)
+	    </td>
+            <td class="match_count cd_col test_seq_col hide_col">
+              <span class="tvar_test_p_cd">0</span>
+            </td>
+            <td class="motif_dtc cd_col test_seq_col hide_col">
+              <span class="tvar_test_dtc">-1</span> 
+            </td>
+	    <td class="tvar_test_pvalue motif_pvalue test_seq_col">1.0e+000</td>
+	    <td class="tvar_match_threshold match_threshold">10.0807</td>
+          </tr>
+        </tbody>
+      </table>
+    </div></td></tr><tr class="more"><th class="motif_word">Motif&nbsp;<div class="help active" data-topic="pop_motifs_word" tabindex="0"></div></th><th class="motif_logo">Logo&nbsp;<div class="help active" data-topic="pop_motifs_logo" tabindex="0"></div></th><th class="motif_logo">RC Logo&nbsp;<div class="help active" data-topic="pop_motifs_rc_logo" tabindex="0"></div></th><th class="motif_pvalue">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th><th class="motif_evalue">E-value&nbsp;<div class="help active" data-topic="pop_motif_test_evalue" tabindex="0"></div></th><th class="motif_sites">Sites&nbsp;<div class="help active" data-topic="pop_motif_sites" tabindex="0"></div></th><th class="motif_more">More&nbsp;<div class="help active" data-topic="pop_more" tabindex="0"></div></th><th class="motif_submit">Submit/Download&nbsp;<div class="help active" data-topic="pop_submit_dl" tabindex="0"></div></th><th class="col_distribution">Positional Distribution&nbsp;<div class="help active" data-topic="pop_site_distr" tabindex="0"></div></th><th class="col_histogram">Matches per Sequence&nbsp;<div class="help active" data-topic="pop_site_hist" tabindex="0"></div></th></tr></tbody><tbody class="collapsed"><tr id="4-GGGAAATCC"><td class="motif_word">4-GGGAAATCC</td><td class="motif_logo"><canvas height="50" width="125" class="normal_logo"></canvas></td><td class="motif_logo"><canvas height="50" width="125" class="flipped_logo"></canvas></td><td class="motif_pvalue">1.0e+000</td><td class="motif_evalue">4.0e+000</td><td class="motif_sites">19 (19.0%)</td><td class="motif_more"><div tabindex="0" class="sym_btn" title="Show more information."><span><span><span class="less">↧</span><span class="more">↥</span></span></span></div></td><td class="motif_submit"><div tabindex="0" class="sym_btn" title="Submit the motif to another MEME Suite program or download it."><span>⇢</span></div></td><td class="col_distribution"><canvas title="Distribution of best motif sites in sequences." width="200" height="90"></canvas></td><td class="col_histogram"><canvas width="200" height="115"></canvas></td></tr><tr class="more"><td colspan="7"><div class="box expanded_motif" id="">
+      <div>
+        <span class="tvar_logo"><canvas height="150" width="376" class="normal_logo"></canvas></span>
+        <span class="tvar_rclogo"><canvas height="150" width="376" class="flipped_logo"></canvas></span>
+      </div>
+      <h4>Details</h4>
+      <table class="details">
+        <thead>
+          <tr>
+            <th class="match_count de_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_pos_ratio" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train Positives&nbsp;<div class="help active" data-topic="pop_motif_train_positives" tabindex="0"></div></th>
+            <th class="match_count de_col">Train Negatives&nbsp;<div class="help active" data-topic="pop_motif_train_negatives" tabindex="0"></div></th>
+            <th class="match_count cd_col hide_col">Train DTC&nbsp;<div class="help active" data-topic="pop_motif_train_dtc" tabindex="0"></div></th>
+            <th class="motif_score">Score&nbsp;<div class="help active" data-topic="pop_motif_train_pvalue" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_pos_ratio" tabindex="0"></div></th>
+	    <th class="match_count cd_col test_seq_col hide_col">Test Positives&nbsp;<div class="help active" data-topic="pop_motif_test_positives" tabindex="0"></div></th>
+	    <th class="match_count de_col test_seq_col">Test Negatives&nbsp;<div class="help active" data-topic="pop_motif_test_negatives" tabindex="0"></div></th>
+            <th class="motif_dtc cd_col test_seq_col hide_col">Test DTC&nbsp;<div class="help active" data-topic="pop_motif_test_dtc" tabindex="0"></div></th>
+	    <th class="motif_pvalue test_seq_col">P-value&nbsp;<div class="help active" data-topic="pop_motif_test_pvalue" tabindex="0"></div></th>
+	    <th class="match_threshold">Match Threshold&nbsp;<div class="help active" data-topic="pop_motif_match_threshold" tabindex="0"></div></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="match_count de_col">
+              <span class="tvar_train_p">19</span> / <span class="tvar_train_p_total">90</span>
+              (<span class="tvar_train_pos_ratio">21.1%</span>)
+            </td>
+            <td class="match_count de_col">
+              <span class="tvar_train_n">0</span> / <span class="tvar_train_n_total">90</span>
+              (<span class="tvar_train_neg_ratio">0.0%</span>)
+            </td>
+            <td class="match_count cd_col hide_col">
+              <span class="tvar_train_p_cd">19</span>
+            </td>
+            <td class="motif_dtc cd_col hide_col">
+              <span class="tvar_train_dtc">-1</span>
+            </td>
+            <td class="tvar_train_pvalue motif_score">6.6e-007</td>
+
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_p">0</span> / <span class="tvar_test_p_total">10</span>
+	      (<span class="tvar_test_pos_ratio">0.0%</span>)
+	    </td>
+	    <td class="match_count de_col test_seq_col">
+	      <span class="tvar_test_n">0</span> / <span class="tvar_test_n_total">10</span>
+	      (<span class="tvar_test_neg_ratio">0.0%</span>)
+	    </td>
+            <td class="match_count cd_col test_seq_col hide_col">
+              <span class="tvar_test_p_cd">0</span>
+            </td>
+            <td class="motif_dtc cd_col test_seq_col hide_col">
+              <span class="tvar_test_dtc">-1</span> 
+            </td>
+	    <td class="tvar_test_pvalue motif_pvalue test_seq_col">1.0e+000</td>
+	    <td class="tvar_match_threshold match_threshold">9.39693</td>
+          </tr>
+        </tbody>
+      </table>
+    </div></td></tr></tbody><tfoot><tr><th class="stop_reason" colspan="6">Stopped because 3 consecutive motifs exceeded the p-value threshold (0.05).</th></tr><tr><th class="run_time" colspan="6">STREME ran for 1.85 seconds.</th></tr></tfoot></table></div>
+    
+    <!-- inputs and settings -->
+    <div id="inputs_sec" class="header">
+      <h2>Inputs &amp; Settings</h2>
+      <span><a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#motifs_sec">Previous</a>&nbsp;<a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#info_sec">Next</a>&nbsp;<a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#">Top</a></span>
+    </div>
+    <div class="box">
+      <h4>Sequences</h4>
+      <table id="seq_info" class="inputs">
+        <tbody><tr>
+          <th>Role</th>
+          <th>Source&nbsp;<div class="help active" data-topic="pop_seq_source" tabindex="0"></div></th>
+          <th>Alphabet&nbsp;<div class="help active" data-topic="pop_seq_alph" tabindex="0"></div></th>
+          <th>Sequence Count&nbsp;<div class="help active" data-topic="pop_seq_count" tabindex="0"></div></th>
+          <th>Total Size&nbsp;<div class="help active" data-topic="pop_total_size" tabindex="0"></div></th>
+        </tr>
+        <tr>
+          <td>Positive (primary) Sequences</td>
+          <td id="ins_pos_seq_source">exact_100pct.fasta</td>
+          <td id="ins_pos_seq_alphabet">DNA</td>
+          <td id="ins_pos_seq_count">100</td>
+          <td id="ins_pos_total_size">10000</td>
+        </tr>
+	<tr>
+          <td>Negative (control) Sequences</td>
+	  <td id="ins_neg_seq_source">2-Order Shuffled Positive Sequences</td>
+	  <td id="ins_neg_seq_alphabet">DNA</td>
+	  <td id="ins_neg_seq_count">100</td>
+	  <td id="ins_neg_total_size">10000</td>
+	</tr>
+      </tbody></table>
+      
+      <h4>Background Model</h4>
+      <span id="bg_source"><p><b>&nbsp;&nbsp;&nbsp;&nbsp;Source: </b>built from the negative (control) sequences</p></span>
+      <span id="bg_order">&nbsp;&nbsp;&nbsp;&nbsp;<b>Order:</b> 2 (only order-0 shown)</span>
+      <span id="alpha_bg"><table class="alpha_bg_table"><thead><tr><th>Name&nbsp;<div class="help active" data-topic="pop_alph_name" tabindex="0"></div></th><th>Freq.&nbsp;<div class="help active" data-topic="pop_alph_freq" tabindex="0"></div></th><th>Bg.&nbsp;<div class="help active" data-topic="pop_alph_bg" tabindex="0"></div></th><th></th><th></th><th></th><th>Bg.&nbsp;<div class="help active" data-topic="pop_alph_bg" tabindex="0"></div></th><th>Freq.&nbsp;<div class="help active" data-topic="pop_alph_freq" tabindex="0"></div></th><th>Name&nbsp;<div class="help active" data-topic="pop_alph_name" tabindex="0"></div></th></tr></thead><tbody><tr><td>Adenine</td><td>0.252</td><td>0.252</td><td><span class="alpha_symbol" style="color: rgb(204, 0, 0);">A</span></td><td>~</td><td><span class="alpha_symbol" style="color: rgb(0, 128, 0);">T</span></td><td>0.252</td><td>0.252</td><td>Thymine</td></tr><tr><td>Cytosine</td><td>0.248</td><td>0.248</td><td><span class="alpha_symbol" style="color: rgb(0, 0, 204);">C</span></td><td>~</td><td><span class="alpha_symbol" style="color: rgb(255, 179, 0);">G</span></td><td>0.248</td><td>0.248</td><td>Guanine</td></tr></tbody></table></span>
+      
+      <h4>Other Settings</h4>
+      <table id="tbl_settings" class="inputs hide_advanced">
+        <tbody><tr>
+          <th>Strand Handling</th>
+          <td id="opt_strand" class="both">
+            <span class="strand_none">This alphabet only has one strand.</span>
+            <span class="strand_given">Only the given strand is processed.</span>
+            <span class="strand_both">Both the given and reverse complement strands are processed.</span>
+          </td>
+        </tr>
+        <tr><th>Objective Function</th><td id="opt_objfun">Differential Enrichment</td></tr>
+        <tr><th>Statistical Test</th><td id="opt_test">Fisher Exact Test</td></tr>
+        <tr class="experimental" style="display: none;"><th>Motif Selection Criterion</th><td id="opt_useer">Output motif with the lowest p-value on the training set each round.</td></tr>
+        <tr><th>Minimum Motif Width</th><td id="opt_minw">8</td></tr>
+        <tr><th>Maximum Motif Width</th><td id="opt_maxw">15</td></tr>
+        <tr id="shuffling"><th>Sequence Shuffling</th><td id="opt_shuffling">Negative sequences are positives shuffled preserving 3-mer frequencies.</td></tr>
+        <tr><th>Test Set</th><td id="opt_hofract">10% of the input sequences were randomly assigned to the test set.</td></tr>
+        <tr><th>Word Evaluation</th><td id="opt_neval">Up to 25 words of each width from 8 to 15 were evaluated to find seeds.</td></tr>
+        <tr><th>Seed Refinement</th><td id="opt_nref">Up to 4 seeds of each width from 8 to 15 were further refined.</td></tr>
+        <tr><th>Refinement Iterations</th><td id="opt_niter">Up to 20 iterations were allowed when refining a seed.</td></tr>
+        <tr class="experimental" style="display: none;"><th>Minimum Score</th><td id="opt_minscore">Match scoring was truncated if a match longer than 5 scored less than 0.</td></tr>
+        <tr class="experimental" style="display: none;"><th>Refinement Match Subsets</th><td id="opt_nsubsets">A new motif was created from the optimal set of matches each refinement iteration.</td></tr>
+        <tr class="experimental" style="display: none;"><th>Minimum Palindrome Ratio</th><td id="opt_min_pal_ratio">0.85</td></tr>
+        <tr class="experimental" style="display: none;"><th>Maximum Palindrome Edit Distance</th><td id="opt_max_pal_ed">5</td></tr>
+        <tr class="experimental" style="display: none;"><th>Print Candidate Motifs?</th><td id="opt_cand">No.</td></tr>
+        <tr><th>Random Number Seed</th><td id="opt_seed">0</td></tr>
+        <tr><th>Trimming of Control Sequences</th><td id="opt_notrim">Trimming of control sequences was allowed.</td></tr>
+        <tr><th>Total Length</th><td id="opt_totallength">The total length of each sequence set was limited to 4.00e+6.</td></tr>
+        <tr><th>Maximum Motif <span id="opt_thresh_type">p-value</span></th><td id="opt_stop_sig">Stop when the p-value is greater than 0.05 for 3 consecutive motifs.</td></tr>
+        <tr><th>Maximum Motifs to Find</th><td id="opt_stop_nmotifs">No maximum number of motifs.</td></tr>
+        <tr><th>Maximum Run Time</th><td id="opt_stop_time">14400 seconds.</td></tr>
+      </tbody></table>
+      
+    </div>
+    <!-- list information on this program -->
+    <div id="info_sec" class="bar" style="position:relative">
+      <div style="position: absolute; right: 0;"><a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#inputs_sec">Previous</a> <a href="https://meme-suite.org/meme/opal-jobs/appSTREME_5.5.917964971579151201176823/streme.html#">Top</a></div>
+      <div class="subsection">
+        <h5 id="version">STREME version</h5>
+        <span id="ins_version">5.5.9</span> 
+        (Release date: <span id="ins_release">Fri Nov 21 15:33:51 2025 -0800</span>)<br>
+      </div>
+      
+      <div class="subsection" id="reference"> <h5>Reference</h5>
+        <span class="citation">
+          Timothy L. Bailey,
+          "STREME: accurate and versatile sequence motif discovery",
+          <i>Bioinformatics</i>, Mar. 24, 2021.
+          <a href="https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btab203/6184861">[full text]</a>
+        </span>
+      </div>
+      <div class="subsection">
+        <h5 id="command">Command line</h5>
+        <textarea id="cmd" rows="3" style="width:100%;" readonly="readonly">        </textarea>
+        
+      </div>
+    </div>
+    
+  
+
+<div id="scrollpad" style="height: 100px;"></div></body></html>
+------MultipartBoundary--RxEB1U1pYOBkzXLT8HcxF59GoboCpJVnMjPpzebaWm----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-fab13df4-dab0-4416-a92a-047f33a26a0a@mhtml.blink
+
+@charset "utf-8";
+
+div.header { position: relative; overflow: hidden; margin: 15px 3px 5px; }
+
+div.header > h2 { font-size: 1.5em; font-style: normal; margin: 0px; font-variant: small-caps; font-family: Georgia, "Times New Roman", Times, serif; }
+
+div.header > span { position: absolute; right: 0px; bottom: 0px; }
+
+div.template { position: absolute; z-index: 1; left: 0px; top: 0px; visibility: hidden; }
+
+div.sym_btn { display: inline-block; text-decoration: underline; cursor: pointer; font-size: 20px; line-height: 20px; text-align: center; width: 20px; height: 20px; color: blue; }
+
+div.sym_btn:hover { color: white; background-color: blue; }
+
+div.sym_btn.positioned { position: absolute; top: 0px; }
+
+div.box + div.box { margin-top: 5px; }
+
+th.motif_ordinal { }
+
+td.motif_ordinal { text-align: right; padding-right: 10px; font-weight: bold; font-size: large; }
+
+th.motif_word { padding-right: 10px; }
+
+td.motif_word { font-size: 15px; font-family: "Courier New", Courier, monospace; padding-right: 10px; font-weight: bold; }
+
+th.motif_logo { padding-right: 10px; }
+
+td.motif_logo { padding-right: 10px; }
+
+th.motif_evalue { text-align: right; padding-right: 10px; }
+
+td.motif_evalue { text-align: right; white-space: nowrap; padding-right: 20px; }
+
+th.motif_more { padding: 0px 5px; }
+
+td.motif_more { text-align: center; padding: 0px 5px; }
+
+th.motif_submit { padding: 0px 5px; }
+
+td.motif_submit { text-align: center; padding: 0px 5px; }
+
+th.motif_score { text-align: right; padding-right: 10px; color: rgb(150, 150, 150); }
+
+td.motif_score { text-align: right; white-space: nowrap; padding-right: 20px; color: rgb(150, 150, 150); }
+
+th.motif_sites, th.motif_pvalue, th.match_count, th.motif_dtc, th.match_threshold { text-align: right; padding-right: 10px; }
+
+td.motif_sites, td.motif_pvalue, td.match_count, td.motif_dtc, td.match_threshold { text-align: right; white-space: nowrap; padding-right: 20px; }
+
+th.stop_reason { text-align: left; padding-right: 10px; }
+
+th.run_time { text-align: left; padding-right: 10px; }
+
+div.tabArea { font-size: 80%; font-weight: bold; }
+
+.norc div.tabArea { display: none; }
+
+span.tab, span.tab:visited { cursor: pointer; color: rgb(136, 136, 136); background-color: rgb(221, 221, 221); border: 2px solid rgb(204, 204, 204); padding: 2px 1em; text-decoration: none; }
+
+span.tab.middle { border-left-width: 0px; }
+
+div.tabArea.base span.tab { border-top-width: 0px; }
+
+div.tabArea.top span.tab { border-bottom-width: 0px; }
+
+span.tab:hover { background-color: rgb(187, 187, 187); border-color: rgb(187, 187, 187); color: rgb(102, 102, 102); }
+
+span.tab.activeTab, span.tab.activeTab:hover, span.tab.activeTab:visited { background-color: white; color: black; cursor: default; }
+
+div.tabMain { border: 2px solid rgb(204, 204, 204); background-color: white; padding: 10px; }
+
+div.tabMain.base { margin-top: 5px; display: inline-block; max-width: 98%; }
+
+div.tabMain.top { margin-bottom: 5px; }
+
+div.grey_background { position: fixed; z-index: 8; background-color: rgb(0, 0, 0); opacity: 0.5; left: 0px; top: 0px; width: 100%; height: 100%; }
+
+div.popup_wrapper { position: fixed; z-index: 9; width: 100%; height: 0px; top: 50%; left: 0px; }
+
+div.popup { width: 600px; z-index: 9; margin-left: auto; margin-right: auto; padding: 5px; background-color: rgb(255, 255, 255); border-style: double; border-width: 5px; border-color: rgb(0, 102, 106); position: relative; }
+
+div.close { cursor: pointer; border: 1px solid black; width: 15px; height: 15px; line-height: 15px; text-align: center; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-size: 15px; font-family: monospace; }
+
+div.close:hover { color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); }
+
+div.navnum { width: 100%; height: 20px; line-height: 20px; text-align: center; font-size: medium; }
+
+div.navarrow { font-size: 30px; text-decoration: none; cursor: pointer; user-select: none; }
+
+div.navarrow > span.inactive { display: inline; }
+
+div.navarrow > span.active { display: none; }
+
+div.navarrow:hover > span.active { display: inline; }
+
+div.navarrow:hover > span.inactive { display: none; }
+
+table.programs { width: 100%; }
+
+table.programs tr { background-color: rgb(238, 255, 238); }
+
+table.programs tr.selected { background-color: rgb(34, 102, 34); color: rgb(255, 255, 255); }
+
+table.programs tr.dna_only { display: none; }
+
+table.programs.alphabet_dna tr.dna_only { display: table-row; }
+
+table.inputs, table.alpha_bg_table { margin-top: 20px; border-collapse: collapse; }
+
+table.inputs { margin-top: 20px; border-collapse: collapse; }
+
+table.inputs * td, table.inputs * th, table.alpha_bg_table * td, table.alpha_bg_table * th { padding: 1px 15px; text-align: left; }
+
+th.hide_col, td.hide_col { display: none; }
+
+span.strand_none, span.strand_given, span.strand_both { display: none; }
+
+td.none span.strand_none, td.given span.strand_given, td.both span.strand_both { display: inline; }
+
+tbody .less, tbody.collapsed .more { display: none; }
+
+tbody.collapsed .less { display: inline; }
+------MultipartBoundary--RxEB1U1pYOBkzXLT8HcxF59GoboCpJVnMjPpzebaWm----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-41223feb-a6d5-46ba-981b-64f14626f089@mhtml.blink
+
+@charset "utf-8";
+
+body { background-color: white; font-size: 12px; font-family: Verdana, Arial, Helvetica, sans-serif; }
+
+div.help { display: inline-block; margin: 0px; padding: 0px; width: 12px; height: 13px; cursor: pointer; background-image: url("data:image/gif;base64,R0lGODlhDAANAIABANR0AP///yH5BAEAAAEALAAAAAAMAA0AAAIdhI8Xy22MIFgv1DttrrJ7mlGNNo4c+aFg6SQuUAAAOw=="); }
+
+div.help:hover { background-image: url("data:image/gif;base64,R0lGODlhDAANAKEAANR0AP///9R0ANR0ACH+EUNyZWF0ZWQgd2l0aCBHSU1QACH5BAEAAAIALAAAAAAMAA0AAAIdDGynCe3PgoxONntvwqz2/z2K2ImjR0KhmSIZUgAAOw=="); }
+
+p.spaced { line-height: 1.8em; }
+
+span.citation { font-family: "Book Antiqua", "Palatino Linotype", serif; color: rgb(0, 74, 77); }
+
+p.pad { padding-left: 30px; padding-top: 5px; padding-bottom: 10px; }
+
+td.jump { font-size: 13px; color: rgb(255, 255, 255); background-color: rgb(0, 102, 106); font-family: Georgia, "Times New Roman", Times, serif; }
+
+a.jump { margin: 15px 0px 0px; font-style: normal; font-variant: small-caps; font-weight: bolder; font-family: Georgia, "Times New Roman", Times, serif; }
+
+h2.mainh { font-size: 1.5em; font-style: normal; margin: 15px 0px 0px; font-variant: small-caps; font-family: Georgia, "Times New Roman", Times, serif; }
+
+h2.line { border-bottom: 1px solid rgb(204, 204, 204); font-size: 1.5em; font-style: normal; margin: 15px 0px 0px; padding-bottom: 3px; font-variant: small-caps; font-family: Georgia, "Times New Roman", Times, serif; }
+
+h4 { border-bottom: 1px solid rgb(204, 204, 204); font-size: 1.2em; font-style: normal; margin: 10px 0px 0px; padding-bottom: 3px; font-family: Georgia, "Times New Roman", Times, serif; }
+
+h5 { margin: 0px; }
+
+a.help { font-size: 9px; font-style: normal; text-transform: uppercase; font-family: Georgia, "Times New Roman", Times, serif; }
+
+div.pad { padding-left: 30px; padding-top: 5px; padding-bottom: 10px; }
+
+div.pad1 { margin: 10px 5px; }
+
+div.pad2 { margin: 25px 5px 5px; }
+
+h2.pad2 { padding: 25px 5px 5px; }
+
+div.pad3 { padding: 5px 0px 10px 30px; }
+
+div.box { border: 2px solid rgb(204, 204, 204); padding: 10px; overflow: hidden; }
+
+div.bar { border-left: 7px solid rgb(0, 102, 106); padding: 5px; margin-top: 25px; }
+
+div.subsection { margin: 25px 0px; }
+
+img { border: 0px; }
+
+th.majorth { text-align: left; }
+
+th.minorth { font-weight: normal; text-align: left; width: 8em; padding: 3px 0px; }
+
+th.actionth { font-weight: normal; text-align: left; }
+
+.explain h5 { font-size: 1em; margin-left: 1em; }
+
+div.doc { margin-left: 2em; margin-bottom: 3em; }
+
+th.trainingset { border-bottom: thin dashed black; font-weight: normal; padding: 0px 10px; }
+
+div.pop_content { position: absolute; z-index: 50; width: 300px; padding: 5px; background: rgb(228, 236, 236); font-size: 12px; font-family: Arial; border-style: double; border-width: 3px; border-color: rgb(170, 34, 68); display: none; }
+
+div.pop_content_wide { position: absolute; z-index: 1; width: 700px; padding: 5px; background: rgb(228, 236, 236); font-size: 12px; font-family: Arial; border-style: double; border-width: 3px; border-color: rgb(170, 34, 68); display: none; }
+
+div.pop_content > :first-child { margin-top: 0px; }
+
+div.pop_content h1, div.pop_content h2, div.pop_content h3, div.pop_content h4, div.pop_content h5, div.pop_content h6, div.pop_content p { margin: 0px; }
+
+div.pop_content p + h1, div.pop_content p + h2, div.pop_content p + h3, div.pop_content p + h4, div.pop_content p + h5, div.pop_content p + h6 { margin-top: 5px; }
+
+div.pop_content p + p { margin-top: 5px; }
+
+div.pop_content > :last-child { margin-bottom: 0px; }
+
+div.pop_content div.pop_close { float: right; bottom: 0px; }
+
+div.pop_content span.pop_close, div.pop_content span.pop_back { display: inline-block; border: 2px outset rgb(102, 20, 41); background-color: rgb(204, 204, 204); padding: 0px 1px; cursor: pointer; color: rgb(170, 34, 68); font-weight: bold; }
+
+div.pop_content span.pop_close:active, div.pop_content span.pop_back:active { border-style: inset; }
+
+div.pop_content span.pop_close { float: right; }
+
+div.pop_content:not(.nested) .nested_only { display: none; }
+
+div.pop_back_sec { margin-bottom: 5px; }
+
+div.pop_close_sec { margin-top: 5px; }
+
+table.hide_advanced tr.advanced { display: none; }
+
+span.show_more { display: none; }
+
+table.hide_advanced span.show_more { display: inline; }
+
+table.hide_advanced span.show_less { display: none; }
+
+div.prog_logo { border-bottom: 0.25em solid rgb(15, 95, 96); height: 4.5em; width: 25em; display: inline-block; }
+
+div.prog_logo img { float: left; width: 4em; border-style: none; margin-right: 0.2em; }
+
+div.prog_logo h1, div.prog_logo h1:hover, div.prog_logo h1:active, div.prog_logo h1:visited { margin: 0px; padding: 0px; font-family: Arial, Helvetica, sans-serif; font-size: 3.2em; line-height: 1em; vertical-align: top; display: block; color: rgb(2, 102, 102); letter-spacing: -0.06em; text-shadow: rgb(102, 102, 102) 0.04em 0.06em 0.05em; }
+
+div.prog_logo h2, div.prog_logo h2:hover, div.prog_logo h2:active, div.prog_logo h2:visited { display: block; margin: 0px; padding: 0px; font-family: Helvetica, sans-serif; font-size: 0.9em; line-height: 1em; letter-spacing: -0.06em; color: black; }
+
+div.prog_logo h3, div.prog_logo h3:hover, div.prog_logo h3:active, div.prog_logo h3:visited { display: block; margin: 0px; padding: 0px; font-family: Helvetica, sans-serif; font-size: 0.9em; line-height: 1.5em; letter-spacing: -0.06em; color: black; }
+
+div.big.prog_logo { font-size: 18px; }
+
+td.ctr { text-align: center; }
+
+table.navigation { margin-top: 0px; border-collapse: collapse; }
+
+table.navigation * td { padding: 0px 10px 0px 0px; }
+------MultipartBoundary--RxEB1U1pYOBkzXLT8HcxF59GoboCpJVnMjPpzebaWm------
