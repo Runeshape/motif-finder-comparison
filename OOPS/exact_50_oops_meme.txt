@@ -1,0 +1,1430 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.9 (Release date: Fri Nov 21 15:33:51 2025 -0800)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= exact_50pct.fasta
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+seq001                   1.0000    100  seq002                   1.0000    100  
+seq003                   1.0000    100  seq004                   1.0000    100  
+seq005                   1.0000    100  seq006                   1.0000    100  
+seq007                   1.0000    100  seq008                   1.0000    100  
+seq009                   1.0000    100  seq010                   1.0000    100  
+seq011                   1.0000    100  seq012                   1.0000    100  
+seq013                   1.0000    100  seq014                   1.0000    100  
+seq015                   1.0000    100  seq016                   1.0000    100  
+seq017                   1.0000    100  seq018                   1.0000    100  
+seq019                   1.0000    100  seq020                   1.0000    100  
+seq021                   1.0000    100  seq022                   1.0000    100  
+seq023                   1.0000    100  seq024                   1.0000    100  
+seq025                   1.0000    100  seq026                   1.0000    100  
+seq027                   1.0000    100  seq028                   1.0000    100  
+seq029                   1.0000    100  seq030                   1.0000    100  
+seq031                   1.0000    100  seq032                   1.0000    100  
+seq033                   1.0000    100  seq034                   1.0000    100  
+seq035                   1.0000    100  seq036                   1.0000    100  
+seq037                   1.0000    100  seq038                   1.0000    100  
+seq039                   1.0000    100  seq040                   1.0000    100  
+seq041                   1.0000    100  seq042                   1.0000    100  
+seq043                   1.0000    100  seq044                   1.0000    100  
+seq045                   1.0000    100  seq046                   1.0000    100  
+seq047                   1.0000    100  seq048                   1.0000    100  
+seq049                   1.0000    100  seq050                   1.0000    100  
+seq051                   1.0000    100  seq052                   1.0000    100  
+seq053                   1.0000    100  seq054                   1.0000    100  
+seq055                   1.0000    100  seq056                   1.0000    100  
+seq057                   1.0000    100  seq058                   1.0000    100  
+seq059                   1.0000    100  seq060                   1.0000    100  
+seq061                   1.0000    100  seq062                   1.0000    100  
+seq063                   1.0000    100  seq064                   1.0000    100  
+seq065                   1.0000    100  seq066                   1.0000    100  
+seq067                   1.0000    100  seq068                   1.0000    100  
+seq069                   1.0000    100  seq070                   1.0000    100  
+seq071                   1.0000    100  seq072                   1.0000    100  
+seq073                   1.0000    100  seq074                   1.0000    100  
+seq075                   1.0000    100  seq076                   1.0000    100  
+seq077                   1.0000    100  seq078                   1.0000    100  
+seq079                   1.0000    100  seq080                   1.0000    100  
+seq081                   1.0000    100  seq082                   1.0000    100  
+seq083                   1.0000    100  seq084                   1.0000    100  
+seq085                   1.0000    100  seq086                   1.0000    100  
+seq087                   1.0000    100  seq088                   1.0000    100  
+seq089                   1.0000    100  seq090                   1.0000    100  
+seq091                   1.0000    100  seq092                   1.0000    100  
+seq093                   1.0000    100  seq094                   1.0000    100  
+seq095                   1.0000    100  seq096                   1.0000    100  
+seq097                   1.0000    100  seq098                   1.0000    100  
+seq099                   1.0000    100  seq100                   1.0000    100  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme exact_50pct.fasta -dna -oc . -nostatus -time 14400 -mod oops -nmotifs 3 -minw 8 -maxw 15 -objfun classic -revcomp -markov_order 0 
+
+model:  mod=          oops    nmotifs=         3    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            8    maxw=           15
+nsites: minsites=      100    maxsites=      100    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=           10000    N=             100
+sample: seed=            0    hsfrac=          0
+        searchsize=  10000    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.252 C 0.248 G 0.248 T 0.252 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.252 C 0.248 G 0.248 T 0.252 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF TGACGTCATCGA MEME-1	width =  12  sites = 100  llr = 865  E-value = 7.4e-115
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  1:811118::19
+pos.-specific     C  1117::81181:
+probability       G  191182:::19:
+matrix            T  711:181181:1
+
+         bits    2.0             
+                 1.8             
+                 1.6             
+                 1.4            *
+Relative         1.2  *    *   **
+Entropy          1.0  **  *******
+(12.5 bits)      0.8 ************
+                 0.6 ************
+                 0.4 ************
+                 0.2 ************
+                 0.0 ------------
+
+Multilevel           TGACGTCATCGA
+consensus                        
+sequence                         
+                                 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                Site  
+-------------            ------  ----- ---------            ------------
+seq098                       +     12  5.96e-08 ACGTTGAAAT TGACGTCATCGA GACCGGGATG
+seq097                       +     64  5.96e-08 TACCCTTAGG TGACGTCATCGA TAGTTGTCCA
+seq095                       +     23  5.96e-08 GCCGGACCGG TGACGTCATCGA TAATTGTCTG
+seq092                       +     78  5.96e-08 CCCAACTTCA TGACGTCATCGA ATGTCCCGTC
+seq090                       +      5  5.96e-08       CTGC TGACGTCATCGA CTGCAGTTCG
+seq089                       +     38  5.96e-08 ACAAATCTCC TGACGTCATCGA GAATATATAC
+seq087                       +     74  5.96e-08 AGGAGAACTT TGACGTCATCGA TTAGACCTGT
+seq086                       +      2  5.96e-08          C TGACGTCATCGA CTTAGTGTAT
+seq085                       +     80  5.96e-08 TCTCGCAACC TGACGTCATCGA CTTAGGAGT 
+seq084                       +     17  5.96e-08 GCTCTCAAGC TGACGTCATCGA AACCTTCATT
+seq083                       +     71  5.96e-08 GATTGTACAA TGACGTCATCGA ACCCGCCCCA
+seq080                       +     50  5.96e-08 CACCGGACAA TGACGTCATCGA TTGTGTCCGC
+seq077                       +     45  5.96e-08 TCCAGTTAAA TGACGTCATCGA GACAGGATTT
+seq074                       +     24  5.96e-08 TTCACAAGCT TGACGTCATCGA AAATCCGAAT
+seq073                       +     80  5.96e-08 GGAAATGACC TGACGTCATCGA ATCTGTCCC 
+seq071                       +     11  5.96e-08 GTGTCGTGGC TGACGTCATCGA ATAGGGGAGC
+seq067                       +     51  5.96e-08 CACTTGTTCG TGACGTCATCGA ATGCATGTCT
+seq064                       +     58  5.96e-08 CGATACCCTT TGACGTCATCGA TCTGGTCCAC
+seq061                       +     45  5.96e-08 GCTCGCAGTA TGACGTCATCGA AGGGTGGTTC
+seq058                       +     78  5.96e-08 CACACTGGCT TGACGTCATCGA CCTCCCAGGT
+seq057                       +     36  5.96e-08 GTTGGCGCTG TGACGTCATCGA GGGAAGGAGC
+seq056                       +     37  5.96e-08 CGATTCCACA TGACGTCATCGA CTCATGGAGG
+seq050                       +     34  5.96e-08 CGATGATGTA TGACGTCATCGA TACTATTAGA
+seq048                       +     86  5.96e-08 GCGCGAAAAT TGACGTCATCGA GTA       
+seq047                       +     22  5.96e-08 TTGTTTTAGT TGACGTCATCGA GGCCATCCGG
+seq042                       +     53  5.96e-08 AGACACTATA TGACGTCATCGA TATCCCGAGG
+seq040                       +     71  5.96e-08 CCGGGTATTT TGACGTCATCGA TTACCTACAG
+seq039                       +     45  5.96e-08 CCGAATGACA TGACGTCATCGA GACAGGTACT
+seq038                       +     76  5.96e-08 CACGCGAAGC TGACGTCATCGA CGCTTACTTG
+seq037                       +     36  5.96e-08 AGTAGTCACA TGACGTCATCGA AGACTGGCGG
+seq036                       +     55  5.96e-08 TGTACCTAGG TGACGTCATCGA GACTCGATTA
+seq034                       +     47  5.96e-08 ATCGGCTCTA TGACGTCATCGA GGCATGCTTT
+seq033                       +      6  5.96e-08      CGGAT TGACGTCATCGA CTCCTGCATA
+seq031                       +     61  5.96e-08 ACTATGAACG TGACGTCATCGA ACCGAGTTAT
+seq029                       +     69  5.96e-08 GGAGGTAAAC TGACGTCATCGA TCCAGTGGCT
+seq028                       +     85  5.96e-08 CATGTAATCG TGACGTCATCGA CGAA      
+seq026                       +     10  5.96e-08  TGTCGTGCA TGACGTCATCGA CCTAAGGGGA
+seq024                       +     11  5.96e-08 ATTTAACTGT TGACGTCATCGA ACCTCTCTGC
+seq023                       +      7  5.96e-08     AATCCA TGACGTCATCGA CAATCAGTTT
+seq021                       +     42  5.96e-08 ATTTGACCAG TGACGTCATCGA AAGGGTCCCG
+seq020                       +     32  5.96e-08 TACCCATACC TGACGTCATCGA GTTCCTTCCG
+seq019                       +     18  5.96e-08 TATGAACATT TGACGTCATCGA ATACTGTAGA
+seq018                       +     69  5.96e-08 CGTACTCCAA TGACGTCATCGA AGACCAAGTA
+seq017                       +     63  5.96e-08 CCTGAGTAGA TGACGTCATCGA ACTGGATACC
+seq011                       +     74  5.96e-08 CTTTTTTTTG TGACGTCATCGA GGCTCTATGT
+seq010                       +     57  5.96e-08 ATATCCAAAC TGACGTCATCGA ATCATCCATT
+seq005                       +     72  5.96e-08 GAGTACACTA TGACGTCATCGA CACGCAGCCG
+seq004                       +     79  5.96e-08 ACATCGTGGG TGACGTCATCGA AAGCATAATT
+seq002                       +      9  5.96e-08   TTCCATGA TGACGTCATCGA GCCGCCTCCC
+seq078                       +     41  4.73e-05 GAGTTCACAG TGGCGGCATGGA AATCACTCAT
+seq045                       +     70  5.97e-05 ACGATCCGCT GCACGTCATCGT TCTATAAAGA
+seq030                       -     85  5.97e-05       TCGA TGACGTCATAGT GGTTAGTCGT
+seq001                       +     17  6.76e-05 CTTAAGCGCC CGACGTTACCGA TAGAGAATCC
+seq091                       -     76  9.01e-05 GTAGGAGTCG TGTAGTCATGGA AATTTACAGT
+seq052                       -     10  2.90e-04 GCGCACGCAT GGACGTCCTTGT CGAGTATAC 
+seq055                       -     36  4.47e-04 CTGGGGCGGT TGAGGTTCCCGA GATGAGCTTA
+seq070                       -     77  5.28e-04 CGCCATTGCG TGACTTTTTCCA ACGAGGCTAG
+seq012                       -     62  5.28e-04 CGATACTCCG TGACGGTCTCCA TAGACTGAAA
+seq003                       -     52  5.72e-04 CGGGGCGACG CGACGTTATCAT AACGTCGAAC
+seq022                       -     62  6.17e-04 TGGAACGTTG TGCAGGCAGCGA CTCTTGTGTC
+seq008                       -     52  6.17e-04 ATTCTATGGG GGATTTCTTCGA GCCCAGAGAA
+seq016                       -     11  6.64e-04 TCCCTGGTGG TTAGTTCCTCGA CATACGCACT
+seq069                       +     21  7.67e-04 CGTAGTGTTG GGGCTGCACCGA TACGGGCACA
+seq062                       -     50  7.67e-04 CGCACGGTGG AGGCGTCGTTGA ACCGCCCTGT
+seq025                       +     36  8.23e-04 AAACCTTAGG AGCATGCATCGA TGCTTGGGTT
+seq054                       -     25  9.49e-04 CTATTTTTCC GGGGTGCATCGA GCCAGATTCG
+seq035                       +     51  9.49e-04 GGAACTCAAT TTAAATCAACGA AATAGAGAGA
+seq027                       -     21  9.49e-04 GGGATAACTC AGGCGGTTTCGA GCTCTCATAT
+seq044                       -     21  1.02e-03 GGACGGGCAA TCAGGTAATCAA TAAGTGAAAC
+seq032                       +     16  1.17e-03 TGACCAAGAA TGAAGGCTTCCT CATGCCACTG
+seq051                       +      6  1.26e-03      GGCAG GGTAGTCACCGT AAAATCGTGA
+seq049                       +     75  1.26e-03 ATTAAAGCGT AGACGGCAATGT CCGGTGAAAC
+seq007                       -     57  1.26e-03 CGGTAGCTCT AGACCGCATTGT AGCCGTTCGG
+seq079                       +     72  1.36e-03 ATAATCCCTG TTACTGCATTAA CGAGGTAACG
+seq065                       +     19  1.46e-03 TATGACCAGC CGAAGTCACGGT CTCTCTCGCA
+seq082                       -     49  1.56e-03 GTGGGTATGC TGACCTCGCTGA TATAACATTT
+seq099                       -     17  1.93e-03 GGGGATCACG TGGCATCTCCAA CAAATGTGCG
+seq096                       -     81  2.07e-03   CCACTACA CGAGTTGATCGA AAGCAATCAG
+seq066                       -     66  2.07e-03 TCTAAGGAGG GGAAGAAATTGA GCTGGCGCTC
+seq060                       -     10  2.07e-03 TGTATTGAGC TGTATGCAACGA TTCACCTTC 
+seq059                       -     55  2.37e-03 GTTGCTCGCA TGTCAACTTTGA GATCGCGATA
+seq093                       +     74  2.70e-03 CCGTAGCACT AGACGTTACTTA GATCATTCTA
+seq063                       -     41  3.07e-03 ACGGTTGCCG TGCCAGAATCAA TTAAACGGTG
+seq053                       +      2  3.07e-03          C GGACAACCTGGA ACTAAGAGCC
+seq006                       +     68  3.07e-03 TTTAAGGGGT GGAAATCTCTGA TTTAAAAACG
+seq046                       -      8  3.28e-03 CCGTCATTCG ACCCGTCATCCT GGCTAAG   
+seq088                       +     36  3.48e-03 ATAGTATTAT TCCAATCATCCA CTACTGCCTA
+seq075                       -     20  3.48e-03 TTAAGGAAAC ACAAGTCTTTGT ATCCCCGTCA
+seq043                       +     22  3.70e-03 AGTACAAGAT ACATTACATCGA AGGGTGCTCA
+seq072                       +     43  3.94e-03 ACCTTCTACT TTAGCGCATGGA TAAATGCGGT
+seq100                       +     25  4.73e-03 TAGGTCTCGT TCACATTACCTA CAAGAACTAC
+seq081                       +     29  5.33e-03 CATAGTGTCT ACATGGCACTGA GGTCTACCGG
+seq014                       -     41  6.00e-03 ATTGGGGATC AGACGTAAGGAA AACAAACTGG
+seq009                       +     82  6.00e-03 TTTATATAGT TGTGAACAGCGA AAGTCGA   
+seq068                       +     28  6.37e-03 GGACACAGTG CTGAGTCACTGA AACAGTTAGC
+seq076                       +     70  7.15e-03 AAGCGCGTTA TGTGGGTTTCAA ACGACACCCT
+seq013                       -     63  7.15e-03 GCGGTTGATC AGAGAGCATTGG ATTTGTGGTT
+seq094                       -     89  7.57e-03          . TTGCTTCCTCGG TAAGACTATA
+seq041                       -     74  8.01e-03 GTGCAAGCTG GGACGATTTGGT AATTTTTGAA
+seq015                       -     34  8.01e-03 ACCTGGATCG CGAATCAATCGA TCTAAGGGCG
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+seq098                              6e-08  11_[+1]_77
+seq097                              6e-08  63_[+1]_25
+seq095                              6e-08  22_[+1]_66
+seq092                              6e-08  77_[+1]_11
+seq090                              6e-08  4_[+1]_84
+seq089                              6e-08  37_[+1]_51
+seq087                              6e-08  73_[+1]_15
+seq086                              6e-08  1_[+1]_87
+seq085                              6e-08  79_[+1]_9
+seq084                              6e-08  16_[+1]_72
+seq083                              6e-08  70_[+1]_18
+seq080                              6e-08  49_[+1]_39
+seq077                              6e-08  44_[+1]_44
+seq074                              6e-08  23_[+1]_65
+seq073                              6e-08  79_[+1]_9
+seq071                              6e-08  10_[+1]_78
+seq067                              6e-08  50_[+1]_38
+seq064                              6e-08  57_[+1]_31
+seq061                              6e-08  44_[+1]_44
+seq058                              6e-08  77_[+1]_11
+seq057                              6e-08  35_[+1]_53
+seq056                              6e-08  36_[+1]_52
+seq050                              6e-08  33_[+1]_55
+seq048                              6e-08  85_[+1]_3
+seq047                              6e-08  21_[+1]_67
+seq042                              6e-08  52_[+1]_36
+seq040                              6e-08  70_[+1]_18
+seq039                              6e-08  44_[+1]_44
+seq038                              6e-08  75_[+1]_13
+seq037                              6e-08  35_[+1]_53
+seq036                              6e-08  54_[+1]_34
+seq034                              6e-08  46_[+1]_42
+seq033                              6e-08  5_[+1]_83
+seq031                              6e-08  60_[+1]_28
+seq029                              6e-08  68_[+1]_20
+seq028                              6e-08  84_[+1]_4
+seq026                              6e-08  9_[+1]_79
+seq024                              6e-08  10_[+1]_78
+seq023                              6e-08  6_[+1]_82
+seq021                              6e-08  41_[+1]_47
+seq020                              6e-08  31_[+1]_57
+seq019                              6e-08  17_[+1]_71
+seq018                              6e-08  68_[+1]_20
+seq017                              6e-08  62_[+1]_26
+seq011                              6e-08  73_[+1]_15
+seq010                              6e-08  56_[+1]_32
+seq005                              6e-08  71_[+1]_17
+seq004                              6e-08  78_[+1]_10
+seq002                              6e-08  8_[+1]_80
+seq078                            4.7e-05  40_[+1]_48
+seq045                              6e-05  69_[+1]_19
+seq030                              6e-05  84_[-1]_4
+seq001                            6.8e-05  16_[+1]_72
+seq091                              9e-05  75_[-1]_13
+seq052                            0.00029  9_[-1]_79
+seq055                            0.00045  35_[-1]_53
+seq070                            0.00053  76_[-1]_12
+seq012                            0.00053  61_[-1]_27
+seq003                            0.00057  51_[-1]_37
+seq022                            0.00062  61_[-1]_27
+seq008                            0.00062  51_[-1]_37
+seq016                            0.00066  10_[-1]_78
+seq069                            0.00077  20_[+1]_68
+seq062                            0.00077  49_[-1]_39
+seq025                            0.00082  35_[+1]_53
+seq054                            0.00095  24_[-1]_64
+seq035                            0.00095  50_[+1]_38
+seq027                            0.00095  20_[-1]_68
+seq044                              0.001  20_[-1]_68
+seq032                             0.0012  15_[+1]_73
+seq051                             0.0013  5_[+1]_83
+seq049                             0.0013  74_[+1]_14
+seq007                             0.0013  56_[-1]_32
+seq079                             0.0014  71_[+1]_17
+seq065                             0.0015  18_[+1]_70
+seq082                             0.0016  48_[-1]_40
+seq099                             0.0019  16_[-1]_72
+seq096                             0.0021  80_[-1]_8
+seq066                             0.0021  65_[-1]_23
+seq060                             0.0021  9_[-1]_79
+seq059                             0.0024  54_[-1]_34
+seq093                             0.0027  73_[+1]_15
+seq063                             0.0031  40_[-1]_48
+seq053                             0.0031  1_[+1]_87
+seq006                             0.0031  67_[+1]_21
+seq046                             0.0033  7_[-1]_81
+seq088                             0.0035  35_[+1]_53
+seq075                             0.0035  19_[-1]_69
+seq043                             0.0037  21_[+1]_67
+seq072                             0.0039  42_[+1]_46
+seq100                             0.0047  24_[+1]_64
+seq081                             0.0053  28_[+1]_60
+seq014                              0.006  40_[-1]_48
+seq009                              0.006  81_[+1]_7
+seq068                             0.0064  27_[+1]_61
+seq076                             0.0072  69_[+1]_19
+seq013                             0.0072  62_[-1]_26
+seq094                             0.0076  88_[-1]
+seq041                              0.008  73_[-1]_15
+seq015                              0.008  33_[-1]_55
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF TGACGTCATCGA width=12 seqs=100
+seq098                   (   12) TGACGTCATCGA  1 
+seq097                   (   64) TGACGTCATCGA  1 
+seq095                   (   23) TGACGTCATCGA  1 
+seq092                   (   78) TGACGTCATCGA  1 
+seq090                   (    5) TGACGTCATCGA  1 
+seq089                   (   38) TGACGTCATCGA  1 
+seq087                   (   74) TGACGTCATCGA  1 
+seq086                   (    2) TGACGTCATCGA  1 
+seq085                   (   80) TGACGTCATCGA  1 
+seq084                   (   17) TGACGTCATCGA  1 
+seq083                   (   71) TGACGTCATCGA  1 
+seq080                   (   50) TGACGTCATCGA  1 
+seq077                   (   45) TGACGTCATCGA  1 
+seq074                   (   24) TGACGTCATCGA  1 
+seq073                   (   80) TGACGTCATCGA  1 
+seq071                   (   11) TGACGTCATCGA  1 
+seq067                   (   51) TGACGTCATCGA  1 
+seq064                   (   58) TGACGTCATCGA  1 
+seq061                   (   45) TGACGTCATCGA  1 
+seq058                   (   78) TGACGTCATCGA  1 
+seq057                   (   36) TGACGTCATCGA  1 
+seq056                   (   37) TGACGTCATCGA  1 
+seq050                   (   34) TGACGTCATCGA  1 
+seq048                   (   86) TGACGTCATCGA  1 
+seq047                   (   22) TGACGTCATCGA  1 
+seq042                   (   53) TGACGTCATCGA  1 
+seq040                   (   71) TGACGTCATCGA  1 
+seq039                   (   45) TGACGTCATCGA  1 
+seq038                   (   76) TGACGTCATCGA  1 
+seq037                   (   36) TGACGTCATCGA  1 
+seq036                   (   55) TGACGTCATCGA  1 
+seq034                   (   47) TGACGTCATCGA  1 
+seq033                   (    6) TGACGTCATCGA  1 
+seq031                   (   61) TGACGTCATCGA  1 
+seq029                   (   69) TGACGTCATCGA  1 
+seq028                   (   85) TGACGTCATCGA  1 
+seq026                   (   10) TGACGTCATCGA  1 
+seq024                   (   11) TGACGTCATCGA  1 
+seq023                   (    7) TGACGTCATCGA  1 
+seq021                   (   42) TGACGTCATCGA  1 
+seq020                   (   32) TGACGTCATCGA  1 
+seq019                   (   18) TGACGTCATCGA  1 
+seq018                   (   69) TGACGTCATCGA  1 
+seq017                   (   63) TGACGTCATCGA  1 
+seq011                   (   74) TGACGTCATCGA  1 
+seq010                   (   57) TGACGTCATCGA  1 
+seq005                   (   72) TGACGTCATCGA  1 
+seq004                   (   79) TGACGTCATCGA  1 
+seq002                   (    9) TGACGTCATCGA  1 
+seq078                   (   41) TGGCGGCATGGA  1 
+seq045                   (   70) GCACGTCATCGT  1 
+seq030                   (   85) TGACGTCATAGT  1 
+seq001                   (   17) CGACGTTACCGA  1 
+seq091                   (   76) TGTAGTCATGGA  1 
+seq052                   (   10) GGACGTCCTTGT  1 
+seq055                   (   36) TGAGGTTCCCGA  1 
+seq070                   (   77) TGACTTTTTCCA  1 
+seq012                   (   62) TGACGGTCTCCA  1 
+seq003                   (   52) CGACGTTATCAT  1 
+seq022                   (   62) TGCAGGCAGCGA  1 
+seq008                   (   52) GGATTTCTTCGA  1 
+seq016                   (   11) TTAGTTCCTCGA  1 
+seq069                   (   21) GGGCTGCACCGA  1 
+seq062                   (   50) AGGCGTCGTTGA  1 
+seq025                   (   36) AGCATGCATCGA  1 
+seq054                   (   25) GGGGTGCATCGA  1 
+seq035                   (   51) TTAAATCAACGA  1 
+seq027                   (   21) AGGCGGTTTCGA  1 
+seq044                   (   21) TCAGGTAATCAA  1 
+seq032                   (   16) TGAAGGCTTCCT  1 
+seq051                   (    6) GGTAGTCACCGT  1 
+seq049                   (   75) AGACGGCAATGT  1 
+seq007                   (   57) AGACCGCATTGT  1 
+seq079                   (   72) TTACTGCATTAA  1 
+seq065                   (   19) CGAAGTCACGGT  1 
+seq082                   (   49) TGACCTCGCTGA  1 
+seq099                   (   17) TGGCATCTCCAA  1 
+seq096                   (   81) CGAGTTGATCGA  1 
+seq066                   (   66) GGAAGAAATTGA  1 
+seq060                   (   10) TGTATGCAACGA  1 
+seq059                   (   55) TGTCAACTTTGA  1 
+seq093                   (   74) AGACGTTACTTA  1 
+seq063                   (   41) TGCCAGAATCAA  1 
+seq053                   (    2) GGACAACCTGGA  1 
+seq006                   (   68) GGAAATCTCTGA  1 
+seq046                   (    8) ACCCGTCATCCT  1 
+seq088                   (   36) TCCAATCATCCA  1 
+seq075                   (   20) ACAAGTCTTTGT  1 
+seq043                   (   22) ACATTACATCGA  1 
+seq072                   (   43) TTAGCGCATGGA  1 
+seq100                   (   25) TCACATTACCTA  1 
+seq081                   (   29) ACATGGCACTGA  1 
+seq014                   (   41) AGACGTAAGGAA  1 
+seq009                   (   82) TGTGAACAGCGA  1 
+seq068                   (   28) CTGAGTCACTGA  1 
+seq076                   (   70) TGTGGGTTTCAA  1 
+seq013                   (   63) AGAGAGCATTGG  1 
+seq094                   (   89) TTGCTTCCTCGG  1 
+seq041                   (   74) GGACGATTTGGT  1 
+seq015                   (   34) CGAATCAATCGA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 12 n= 8900 bayes= 6.45943 E= 7.4e-115 
+  -107   -205   -131    151 
+ -1329   -163    179   -207 
+   168   -231   -163   -207 
+   -85    158   -146   -307 
+  -133   -305    160   -107 
+  -207   -463    -54    159 
+  -233    176   -463   -133 
+   170   -205   -363   -133 
+  -307   -105   -305    170 
+  -465    165   -182    -85 
+  -185   -231    179   -365 
+   177  -1329   -363   -107 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 12 nsites= 100 E= 7.4e-115 
+ 0.120000  0.060000  0.100000  0.720000 
+ 0.000000  0.080000  0.860000  0.060000 
+ 0.810000  0.050000  0.080000  0.060000 
+ 0.140000  0.740000  0.090000  0.030000 
+ 0.100000  0.030000  0.750000  0.120000 
+ 0.060000  0.010000  0.170000  0.760000 
+ 0.050000  0.840000  0.010000  0.100000 
+ 0.820000  0.060000  0.020000  0.100000 
+ 0.030000  0.120000  0.030000  0.820000 
+ 0.010000  0.780000  0.070000  0.140000 
+ 0.070000  0.050000  0.860000  0.020000 
+ 0.860000  0.000000  0.020000  0.120000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TGACGTCATCGA MEME-1 regular expression
+--------------------------------------------------------------------------------
+TGACGTCATCGA
+--------------------------------------------------------------------------------
+
+
+
+
+Time  3.42 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF CCRMMSWA MEME-2	width =   8  sites = 100  llr = 469  E-value = 5.5e+045
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 Description
+--------------------------------------------------------------------------------
+Simplified        A  ::54523a
+pos.-specific     C  96:644::
+probability       G  :24:142:
+matrix            T  :22:1:5:
+
+         bits    2.0         
+                 1.8        *
+                 1.6 *      *
+                 1.4 *      *
+Relative         1.2 *      *
+Entropy          1.0 *      *
+(6.8 bits)       0.8 *  *   *
+                 0.6 ** *  **
+                 0.4 ********
+                 0.2 ********
+                 0.0 --------
+
+Multilevel           CCACAGTA
+consensus             GGACCA 
+sequence              TT     
+                             
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value              Site
+-------------            ------  ----- ---------            --------
+seq094                       -     30  1.53e-05 GCCCCCTGCC CCACAGTA TTAGTGCACA
+seq033                       +     38  9.10e-05 AATGTATTAA CCAAAGTA CACTGTTGGA
+seq027                       -     43  9.10e-05 CCTCTGATTG CCAAAGTA GGGATAACTC
+seq082                       +     32  1.37e-04 ACGCCTCTCT CCACCCTA AATGTTATAT
+seq039                       -     16  1.37e-04 CCACCCCAGG CCAAACTA ACGGACGGCC
+seq016                       +     48  1.37e-04 ATTCACTCAG CCAAACTA ACCCCGGTTA
+seq004                       +     49  1.37e-04 GCATTAGGAC CCACCCTA ACGGTCTCCC
+seq060                       +     74  1.52e-04 GCAATGGCAG CCACACAA GAGTTGGTGT
+seq069                       -     53  2.88e-04 TCGCGCGGCC CCGCAGAA GGATTGGAGT
+seq005                       -     50  2.88e-04 GTACTCCTAA CCGCCCTA CAGAAGCAAT
+seq083                       +     90  3.80e-04 CGAACCCGCC CCACCGAA CGG       
+seq057                       +      7  3.80e-04     TCGAGC CCGCACAA GTTAGGGTTG
+seq001                       -     79  3.80e-04 TACCCGCCCA CGACACTA GATATCAGTG
+seq049                       +     43  4.26e-04 CCCACATATC CCACCCAA AACCCAAATT
+seq019                       -     31  4.26e-04 ACCTGCAGAT CTACAGTA TTCGATGACG
+seq086                       +     76  5.02e-04 TCTTTGTTAT CGGCAGTA TGGATAATCC
+seq078                       +     65  5.02e-04 TCACTCATCG CGGCAGTA TTGAGAAACA
+seq065                       +     60  5.02e-04 CACAAGCCAA CCACAGGA GCTTTTGAAA
+seq053                       +     71  5.02e-04 GAAGACGCGG CGGCAGTA AATTAATTAA
+seq028                       +     13  5.02e-04 ACAGAAGGGA CCACAGGA GGATAGTAGG
+seq070                       -      1  6.69e-04 GTGGTAGCTG CCGACCTA           
+seq018                       -      7  6.69e-04 AAGCCACAGA CCGCCGAA CTCCTG    
+seq007                       -     15  6.69e-04 CCGCCTAGCA CGGCACTA CGCCCCATAC
+seq076                       +     39  8.36e-04 ATTGTCAAAG CCTAACTA AAGAGGGCGC
+seq046                       -     59  9.43e-04 CATGGTTTCC CCTCACAA GACAAGCGTA
+seq043                       +      8  9.43e-04    CATTGAT CTAAAGTA CAAGATACAT
+seq012                       +     41  9.43e-04 CGGACCCTAT CTGCACTA ACTTTTCAGT
+seq098                       -     69  1.09e-03 CCTCACGTCG CCGAAATA TCGTCTGTCT
+seq097                       +     88  1.09e-03 GTTGTCCATC CTAAACTA TTCAA     
+seq036                       +     19  1.09e-03 ATGACCCTCA CGGCCGTA TATACCAACA
+seq022                       -     36  1.09e-03 TCATGGGGAC CCGCCATA AAATACCATA
+seq064                       +     20  1.31e-03 AGTTGGCCTC CTACACAA AATACGTAAT
+seq056                       +     10  1.31e-03  AGCTTTGTA CCAACATA TGTACCAAGC
+seq011                       -     40  1.31e-03 TGCATCGCAG CGGCAGAA CCAGAACAAT
+seq080                       +     71  1.51e-03 ATTGTGTCCG CGAAAGAA GTTGCTTAGT
+seq077                       +      7  1.51e-03     GGCTCG CTGCCGTA AGACACGAAT
+seq059                       -     86  1.51e-03    ATCTGTC CCTACCTA CAGACTAGAG
+seq058                       +     30  1.51e-03 CCTTTCTTGT CCTAAGAA GCTAAGGAAA
+seq051                       +     43  1.51e-03 TCCGGAAATC CGTCACTA TGATAAGAAA
+seq024                       -     90  1.51e-03        GCT CCTAAGAA ATCTAGGTCC
+seq085                       -     48  1.69e-03 GTTCGGGGAT CCGCCGGA ACTGAGAACG
+seq075                       +     85  1.93e-03 CTGGTCCACA CCTCAGGA CCAAAATC  
+seq040                       -      6  1.93e-03 TGCTGAGACC CCAACGGA TAAGT     
+seq032                       -     54  1.93e-03 GCGCCGAGTC CCGACATA TCCTGACGAG
+seq010                       +     91  1.93e-03 CATCAACTGT CTACCGAA CG        
+seq008                       -     87  1.93e-03     TCTACT CGGACGTA CAGCCTGCGA
+seq041                       +     30  2.21e-03 GGCTAGATAG CCAACCGA AGCTGCACAT
+seq037                       -     84  2.21e-03  CGGATCTAG CGGAAGAA AATTACATGG
+seq100                       -     72  2.41e-03 TGGTGAATAC CGGAACAA TCGTACACGG
+seq089                       -      1  2.41e-03 AGTCTGCATT CTGCAATA           
+seq071                       +     42  2.41e-03 CTTCTAACCA CGTAACTA GGAACATTAG
+seq047                       -     67  2.41e-03 CTTCGTTTAT CGACAAAA GCGGTGGATT
+seq072                       -     12  2.66e-03 ATTCCGAGAA CTGACCTA CCTTGCGGAC
+seq067                       -     78  2.66e-03 GAATCGTCAC CCACATTA AATCAAGACA
+seq020                       +     48  2.66e-03 CATCGAGTTC CTTCCGTA TATAACAGGT
+seq017                       +     10  2.66e-03  ATTCCAATA CCGCGGTA CGCAGACCGC
+seq015                       +     93  2.66e-03 CTTCTGAGTG CTGCCGAA           
+seq066                       +      9  2.98e-03   TCCGCACT CCACCAGA AGCGCAGTAA
+seq048                       -     44  2.98e-03 CATGAGTGAG CGGAAATA CAGGGTTGGC
+seq038                       +     34  2.98e-03 CGAGCGTCGT CCTCCGGA CATGGATGTG
+seq034                       -     24  2.98e-03 CCGATCGTTC CGGAAATA GATCCCGGTG
+seq013                       +     41  2.98e-03 GAACACACGA CCAAAAGA CTGAAACCAC
+seq088                       +     68  3.26e-03 TATGGCTGCA CCACGGAA GGTTATCAGT
+seq074                       +     13  3.26e-03 CGTTATCATA CTTCACAA GCTTGACGTC
+seq044                       +     67  3.26e-03 CAATACAGAA CGTCAATA GAATGGCCAT
+seq026                       -     41  3.26e-03 AGCGAAATAT CCTACATA GACCGGGATT
+seq021                       +     82  3.26e-03 CACAGTAACT CCTCCCGA ACGTTTCCAA
+seq025                       +     61  3.50e-03 TTGGGTTCGG CCTCCAAA ACATCCAGGG
+seq009                       +     27  3.50e-03 TCCGACGCTC CTAAAGGA GCCATCCGTT
+seq002                       -     32  3.50e-03 AAACACCCCG CCACGCAA CGGGAGGCGG
+seq073                       -     49  3.76e-03 ACTTGGTCTG CCGAGGTA GCTTTGTCTA
+seq006                       -     22  3.76e-03 ATCAGATCTT CCGAGGTA GCGTCGGAAG
+seq003                       -      7  3.76e-03 CTTAAAATGT CCGCCAGA CGGACC    
+seq079                       +      5  4.16e-03       ATAA CCACATAA AGAACGTACA
+seq031                       +     28  4.16e-03 AGGGCCATTC CCACTATA GTCGGAAAAA
+seq084                       -     33  4.46e-03 AGTCGATTGC CCAATGAA GGTTTCGATG
+seq052                       +     70  4.46e-03 ATGTGGAGTC CCAAGGAA TGAACAAATT
+seq050                       -     52  4.46e-03 GTTGGTAATA CGACTCTA ATAGTATCGA
+seq035                       +      1  4.46e-03          . CCAGAGTA CTGACTGCTG
+seq090                       -     36  4.72e-03 GGAGCTGGAC CGTCAAAA TAGGGGAACC
+seq030                       +     31  4.72e-03 AAGCATGCAT CTGAACGA TGGTCAAAGC
+seq063                       -     89  5.07e-03       GCAT CGTACCAA TACAATCTCG
+seq029                       -     81  5.07e-03 TCGGAATCAG CCACTGGA TCGATGACGT
+seq054                       +     10  5.47e-03  GGCAATTTT CGGACCGA ATCTGGCTCG
+seq042                       -     30  5.84e-03 TGTCTGGCAC CCAGCGTA GTTAGCGTTA
+seq095                       -     56  6.19e-03 GAACTGGTTG CTAAGGTA CTAACACGGT
+seq045                       -     17  6.19e-03 AGGATACTAT CTGCTCTA AAGAGCAGTT
+seq014                       -     14  6.62e-03 GGCACACACA CCTCCTTA TATCATTTGC
+seq092                       -     22  7.07e-03 TCTTCGACCT CGGATCTA TTCAATTCGG
+seq091                       -     48  7.07e-03 GCGTCACGCT CGACATAA ATGCATTGAC
+seq061                       -      9  7.07e-03 TGAGCCGATT CCTACAGA TCAACAAA  
+seq081                       -     21  8.94e-03 AGTGCCATGT AGACACTA TGATTATCTG
+seq093                       -     28  1.06e-02 ACCCCAATAG CTGGACTA TTGGAGCTCC
+seq023                       -     27  1.12e-02 ATCCTGTGAG ACACAAAA ACTGATTGTC
+seq099                       +     80  1.24e-02 TATCCCTCCT ATACCCTA ATGGTAGTTG
+seq087                       +     28  1.24e-02 AGCGGTGCAT GCGAACTA GTAGTTAGCT
+seq055                       -     22  1.31e-02 CCGAGATGAG CTTATGAA CTCCGATTAT
+seq062                       +     62  1.38e-02 AACGACGCCT CCACCGTG CGTCAAGCTT
+seq096                       -     45  1.45e-02 GCCTAGTCGT ATACAATA TGGAAAAGGA
+seq068                       -     83  1.68e-02 AACCTGGATC GCAACCAA TGCCCCGTTC
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+seq094                            1.5e-05  29_[-2]_63
+seq033                            9.1e-05  37_[+2]_55
+seq027                            9.1e-05  42_[-2]_50
+seq082                            0.00014  31_[+2]_61
+seq039                            0.00014  15_[-2]_77
+seq016                            0.00014  47_[+2]_45
+seq004                            0.00014  48_[+2]_44
+seq060                            0.00015  73_[+2]_19
+seq069                            0.00029  52_[-2]_40
+seq005                            0.00029  49_[-2]_43
+seq083                            0.00038  89_[+2]_3
+seq057                            0.00038  6_[+2]_86
+seq001                            0.00038  78_[-2]_14
+seq049                            0.00043  42_[+2]_50
+seq019                            0.00043  30_[-2]_62
+seq086                             0.0005  75_[+2]_17
+seq078                             0.0005  64_[+2]_28
+seq065                             0.0005  59_[+2]_33
+seq053                             0.0005  70_[+2]_22
+seq028                             0.0005  12_[+2]_80
+seq070                            0.00067  [-2]_92
+seq018                            0.00067  6_[-2]_86
+seq007                            0.00067  14_[-2]_78
+seq076                            0.00084  38_[+2]_54
+seq046                            0.00094  58_[-2]_34
+seq043                            0.00094  7_[+2]_85
+seq012                            0.00094  40_[+2]_52
+seq098                             0.0011  68_[-2]_24
+seq097                             0.0011  87_[+2]_5
+seq036                             0.0011  18_[+2]_74
+seq022                             0.0011  35_[-2]_57
+seq064                             0.0013  19_[+2]_73
+seq056                             0.0013  9_[+2]_83
+seq011                             0.0013  39_[-2]_53
+seq080                             0.0015  70_[+2]_22
+seq077                             0.0015  6_[+2]_86
+seq059                             0.0015  85_[-2]_7
+seq058                             0.0015  29_[+2]_63
+seq051                             0.0015  42_[+2]_50
+seq024                             0.0015  89_[-2]_3
+seq085                             0.0017  47_[-2]_45
+seq075                             0.0019  84_[+2]_8
+seq040                             0.0019  5_[-2]_87
+seq032                             0.0019  53_[-2]_39
+seq010                             0.0019  90_[+2]_2
+seq008                             0.0019  86_[-2]_6
+seq041                             0.0022  29_[+2]_63
+seq037                             0.0022  83_[-2]_9
+seq100                             0.0024  71_[-2]_21
+seq089                             0.0024  [-2]_92
+seq071                             0.0024  41_[+2]_51
+seq047                             0.0024  66_[-2]_26
+seq072                             0.0027  11_[-2]_81
+seq067                             0.0027  77_[-2]_15
+seq020                             0.0027  47_[+2]_45
+seq017                             0.0027  9_[+2]_83
+seq015                             0.0027  92_[+2]
+seq066                              0.003  8_[+2]_84
+seq048                              0.003  43_[-2]_49
+seq038                              0.003  33_[+2]_59
+seq034                              0.003  23_[-2]_69
+seq013                              0.003  40_[+2]_52
+seq088                             0.0033  67_[+2]_25
+seq074                             0.0033  12_[+2]_80
+seq044                             0.0033  66_[+2]_26
+seq026                             0.0033  40_[-2]_52
+seq021                             0.0033  81_[+2]_11
+seq025                             0.0035  60_[+2]_32
+seq009                             0.0035  26_[+2]_66
+seq002                             0.0035  31_[-2]_61
+seq073                             0.0038  48_[-2]_44
+seq006                             0.0038  21_[-2]_71
+seq003                             0.0038  6_[-2]_86
+seq079                             0.0042  4_[+2]_88
+seq031                             0.0042  27_[+2]_65
+seq084                             0.0045  32_[-2]_60
+seq052                             0.0045  69_[+2]_23
+seq050                             0.0045  51_[-2]_41
+seq035                             0.0045  [+2]_92
+seq090                             0.0047  35_[-2]_57
+seq030                             0.0047  30_[+2]_62
+seq063                             0.0051  88_[-2]_4
+seq029                             0.0051  80_[-2]_12
+seq054                             0.0055  9_[+2]_83
+seq042                             0.0058  29_[-2]_63
+seq095                             0.0062  55_[-2]_37
+seq045                             0.0062  16_[-2]_76
+seq014                             0.0066  13_[-2]_79
+seq092                             0.0071  21_[-2]_71
+seq091                             0.0071  47_[-2]_45
+seq061                             0.0071  8_[-2]_84
+seq081                             0.0089  20_[-2]_72
+seq093                              0.011  27_[-2]_65
+seq023                              0.011  26_[-2]_66
+seq099                              0.012  79_[+2]_13
+seq087                              0.012  27_[+2]_65
+seq055                              0.013  21_[-2]_71
+seq062                              0.014  61_[+2]_31
+seq096                              0.014  44_[-2]_48
+seq068                              0.017  82_[-2]_10
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF CCRMMSWA width=8 seqs=100
+seq094                   (   30) CCACAGTA  1 
+seq033                   (   38) CCAAAGTA  1 
+seq027                   (   43) CCAAAGTA  1 
+seq082                   (   32) CCACCCTA  1 
+seq039                   (   16) CCAAACTA  1 
+seq016                   (   48) CCAAACTA  1 
+seq004                   (   49) CCACCCTA  1 
+seq060                   (   74) CCACACAA  1 
+seq069                   (   53) CCGCAGAA  1 
+seq005                   (   50) CCGCCCTA  1 
+seq083                   (   90) CCACCGAA  1 
+seq057                   (    7) CCGCACAA  1 
+seq001                   (   79) CGACACTA  1 
+seq049                   (   43) CCACCCAA  1 
+seq019                   (   31) CTACAGTA  1 
+seq086                   (   76) CGGCAGTA  1 
+seq078                   (   65) CGGCAGTA  1 
+seq065                   (   60) CCACAGGA  1 
+seq053                   (   71) CGGCAGTA  1 
+seq028                   (   13) CCACAGGA  1 
+seq070                   (    1) CCGACCTA  1 
+seq018                   (    7) CCGCCGAA  1 
+seq007                   (   15) CGGCACTA  1 
+seq076                   (   39) CCTAACTA  1 
+seq046                   (   59) CCTCACAA  1 
+seq043                   (    8) CTAAAGTA  1 
+seq012                   (   41) CTGCACTA  1 
+seq098                   (   69) CCGAAATA  1 
+seq097                   (   88) CTAAACTA  1 
+seq036                   (   19) CGGCCGTA  1 
+seq022                   (   36) CCGCCATA  1 
+seq064                   (   20) CTACACAA  1 
+seq056                   (   10) CCAACATA  1 
+seq011                   (   40) CGGCAGAA  1 
+seq080                   (   71) CGAAAGAA  1 
+seq077                   (    7) CTGCCGTA  1 
+seq059                   (   86) CCTACCTA  1 
+seq058                   (   30) CCTAAGAA  1 
+seq051                   (   43) CGTCACTA  1 
+seq024                   (   90) CCTAAGAA  1 
+seq085                   (   48) CCGCCGGA  1 
+seq075                   (   85) CCTCAGGA  1 
+seq040                   (    6) CCAACGGA  1 
+seq032                   (   54) CCGACATA  1 
+seq010                   (   91) CTACCGAA  1 
+seq008                   (   87) CGGACGTA  1 
+seq041                   (   30) CCAACCGA  1 
+seq037                   (   84) CGGAAGAA  1 
+seq100                   (   72) CGGAACAA  1 
+seq089                   (    1) CTGCAATA  1 
+seq071                   (   42) CGTAACTA  1 
+seq047                   (   67) CGACAAAA  1 
+seq072                   (   12) CTGACCTA  1 
+seq067                   (   78) CCACATTA  1 
+seq020                   (   48) CTTCCGTA  1 
+seq017                   (   10) CCGCGGTA  1 
+seq015                   (   93) CTGCCGAA  1 
+seq066                   (    9) CCACCAGA  1 
+seq048                   (   44) CGGAAATA  1 
+seq038                   (   34) CCTCCGGA  1 
+seq034                   (   24) CGGAAATA  1 
+seq013                   (   41) CCAAAAGA  1 
+seq088                   (   68) CCACGGAA  1 
+seq074                   (   13) CTTCACAA  1 
+seq044                   (   67) CGTCAATA  1 
+seq026                   (   41) CCTACATA  1 
+seq021                   (   82) CCTCCCGA  1 
+seq025                   (   61) CCTCCAAA  1 
+seq009                   (   27) CTAAAGGA  1 
+seq002                   (   32) CCACGCAA  1 
+seq073                   (   49) CCGAGGTA  1 
+seq006                   (   22) CCGAGGTA  1 
+seq003                   (    7) CCGCCAGA  1 
+seq079                   (    5) CCACATAA  1 
+seq031                   (   28) CCACTATA  1 
+seq084                   (   33) CCAATGAA  1 
+seq052                   (   70) CCAAGGAA  1 
+seq050                   (   52) CGACTCTA  1 
+seq035                   (    1) CCAGAGTA  1 
+seq090                   (   36) CGTCAAAA  1 
+seq030                   (   31) CTGAACGA  1 
+seq063                   (   89) CGTACCAA  1 
+seq029                   (   81) CCACTGGA  1 
+seq054                   (   10) CGGACCGA  1 
+seq042                   (   30) CCAGCGTA  1 
+seq095                   (   56) CTAAGGTA  1 
+seq045                   (   17) CTGCTCTA  1 
+seq014                   (   14) CCTCCTTA  1 
+seq092                   (   22) CGGATCTA  1 
+seq091                   (   48) CGACATAA  1 
+seq061                   (    9) CCTACAGA  1 
+seq081                   (   21) AGACACTA  1 
+seq093                   (   28) CTGGACTA  1 
+seq023                   (   27) ACACAAAA  1 
+seq099                   (   80) ATACCCTA  1 
+seq087                   (   28) GCGAACTA  1 
+seq055                   (   22) CTTATGAA  1 
+seq062                   (   62) CCACCGTG  1 
+seq096                   (   45) ATACAATA  1 
+seq068                   (   83) GCAACCAA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 8 n= 9300 bayes= 6.52356 E= 5.5e+045 
+  -266    192   -363  -1329 
+ -1329    118     -5    -33 
+    84  -1329     50    -33 
+    67    120   -305  -1329 
+   102     50   -182   -185 
+   -41     54     73   -266 
+    25  -1329    -63    110 
+   197  -1329   -463  -1329 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 8 nsites= 100 E= 5.5e+045 
+ 0.040000  0.940000  0.020000  0.000000 
+ 0.000000  0.560000  0.240000  0.200000 
+ 0.450000  0.000000  0.350000  0.200000 
+ 0.400000  0.570000  0.030000  0.000000 
+ 0.510000  0.350000  0.070000  0.070000 
+ 0.190000  0.360000  0.410000  0.040000 
+ 0.300000  0.000000  0.160000  0.540000 
+ 0.990000  0.000000  0.010000  0.000000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif CCRMMSWA MEME-2 regular expression
+--------------------------------------------------------------------------------
+C[CGT][AGT][CA][AC][GC][TA]A
+--------------------------------------------------------------------------------
+
+
+
+
+Time  6.19 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF GCHSRBKATKY MEME-3	width =  11  sites = 100  llr = 460  E-value = 5.0e+056
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 Description
+--------------------------------------------------------------------------------
+Simplified        A  132:3::8121
+pos.-specific     C  :635142::13
+probability       G  8:144431:3:
+matrix            T  11311251946
+
+         bits    2.0            
+                 1.8            
+                 1.6            
+                 1.4         *  
+Relative         1.2         *  
+Entropy          1.0 *      **  
+(6.6 bits)       0.8 **     **  
+                 0.6 ** *  *** *
+                 0.4 ** * **** *
+                 0.2 ** ********
+                 0.0 -----------
+
+Multilevel           GCCCGGTATTT
+consensus             ATGACG  GC
+sequence               A  T     
+                                
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value               Site  
+-------------            ------  ----- ---------            -----------
+seq040                       +     60  2.15e-06 ATGAGCCCCG GCCGGGTATTT TGACGTCATC
+seq003                       +     89  6.38e-05 GAGGCCCGCT GCCGACTATAT C         
+seq057                       -     67  7.92e-05 TAGGGCTCTA GCTCGGCATGT GACAACCGAG
+seq051                       -     19  9.52e-05 TTCCGGACGG GATCACGATTT TACGGTGACT
+seq080                       -     28  1.15e-04 TGTCCGGTGC GCTCGGTATTA GCATTCTGCG
+seq046                       -     82  1.15e-04   ATCCCTGA GCAGAGTATAT TCTAGCATGG
+seq086                       +     34  1.38e-04 ATTCTGCGAA GCTCCGTATTC CACCTAAGGA
+seq026                       -     30  1.38e-04 ATCCTACATA GACCGGGATTC CCCTTAGGTC
+seq025                       -     69  1.63e-04 GCTAGCTAAA GCCCTGGATGT TTTGGAGGCC
+seq055                       +     88  1.94e-04 CCCCTTGCAC GCACATGATGT CA        
+seq087                       +     43  2.28e-04 CTAGTAGTTA GCTGGCTATTA TGTGTTCTCT
+seq082                       +      5  2.28e-04       AGTT GAGCGTTATTT GGGCTAACGC
+seq030                       -     10  2.28e-04 ATGCATGCTT GCTGACTATCT TCGGGGATT 
+seq014                       +     29  2.28e-04 AGGTGTGTGT GCCCAGTTTGT TTTCCTTACG
+seq096                       +     12  2.66e-04 GCCGTACATG GAGGGCTATGT ACCAAATGCC
+seq054                       -     41  2.66e-04 TGGAAATTGT GCATGCTATTT TTCCGGGGTG
+seq063                       -     73  3.11e-04 ACCAATACAA TCTCGGGATTT ACGTGCGTGG
+seq048                       -     69  3.11e-04 GTCAATTTTC GCGCGCGATGC CTGATTTCAT
+seq015                       -     76  3.11e-04 GCAGCACTCA GAAGACTATTC GGCCTAAGCG
+seq099                       +     64  3.60e-04 TTCCAGAATC GCTGGGTATCC CTCCTATACC
+seq100                       -     52  4.16e-04 ATCGTACACG GAGGAGGATTT AATATGTAGT
+seq062                       -     36  4.16e-04 TCGTTGAACC GCCCTGTATAC CGACACAGTG
+seq016                       +     31  4.16e-04 AACCACCAGG GATGATTATTC ACTCAGCCAA
+seq091                       +     22  4.81e-04 CATGTGCCGA GCACCGCATTT AGTCAGTCAA
+seq050                       +     79  4.81e-04 CTGTCTAGAA GCATGGGATTT GACTGTCAAC
+seq008                       -     28  5.53e-04 CAGAGAATCC TCTGACTATGT AAAATCAGCG
+seq059                       -     44  6.34e-04 TCAACTTTGA GATCGCGATAC GGGCGCCTTG
+seq023                       +     36  6.34e-04 TTTTTGTGTC TCACAGGATTT GGAGTCACTC
+seq090                       +     49  7.23e-04 TGACGGTCCA GCTCCTCATTT ATTCCGTCCC
+seq065                       -      8  7.23e-04 CGTGACTTCG GCTGGTCATAT GCGGCAA   
+seq072                       -     67  8.23e-04 ACCCTGAGAA GCTGAGTGTTC TCACCGCATT
+seq024                       -     43  8.23e-04 ACCCAATGGC GCCCACCATTA GAGTACTGTT
+seq098                       +     24  9.36e-04 ACGTCATCGA GACCGGGATGA CCCTTACGTA
+seq094                       -     49  9.36e-04 CTAATGCGGA ACCCGCCATTT TGCCCCCTGC
+seq073                       +      6  9.36e-04      CGTGG GACGTCTATGC ATAATGACGC
+seq071                       -     76  9.36e-04 TTCTTAGTCC GCAGGTTGTTT AGGCTATCTC
+seq009                       +     66  9.36e-04 AGATAAGTCG GCTCGTTTTAT ATAGTTGTGA
+seq028                       +     69  1.06e-03 GCTCATCTCG GCTTGGCATGT AATCGTGACG
+seq084                       -     75  1.20e-03 CCGCTTGGTC GCCGTTGATAT GTACAGCACA
+seq066                       +     18  1.20e-03 TCCACCAGAA GCGCAGTAATT CTGACCAAAC
+seq053                       +     21  1.20e-03 GGAACTAAGA GCCGGTGATGA TATCCTAGGA
+seq061                       -     74  1.35e-03 ACTGGGTCAC GCACCGGATCT CCGCCCCGAA
+seq044                       +     48  1.35e-03 CGTCCGATAA GCTCACTATCA ATACAGAACG
+seq006                       +     37  1.35e-03 CGGAAGATCT GATCAGGATGA TTCTGCAAGC
+seq097                       -     39  1.51e-03 AGGGTAAACG GCACGGGAAGT TTCGCCCTTG
+seq021                       +     25  1.51e-03 GATTAACGTT GTCGATTATTT GACCAGTGAC
+seq011                       +     59  1.51e-03 TGCGATGCAT TCTCGCTTTTT TTTGTGACGT
+seq064                       -     90  1.70e-03          . GCTCACTGTAC TCACTACCCG
+seq052                       +     26  1.70e-03 ACGTCCATGC GTGCGCTATGT ATTCCGGCGC
+seq031                       +     17  1.70e-03 CACCCCAACA GAGGGCCATTC CCACTATAGT
+seq077                       -     21  1.90e-03 AACTGGATTT ACTCCGTATTC GTGTCTTACG
+seq041                       +     55  2.11e-03 CATTACTAAC TACCACCATTT CAAAAATTAC
+seq002                       +     73  2.11e-03 GAGTTGCCTG AACCGTTATTC GTAAAGGGTG
+seq017                       -     39  2.35e-03 ACTCAGGCTT GAACTCTTTTT TGCAAGAACA
+seq085                       +      8  2.61e-03    GGCCACG GACAGTTATTT CCCCTGAGAC
+seq035                       +     78  2.61e-03 AGAGATTCCT TCAGCGGATTT GTCATCTTCC
+seq005                       +     13  2.61e-03 TCCCCCCAAT GACCGCGGTGC GTGCATACCA
+seq095                       +     83  2.88e-03 CCCCTCCCTG GACCGCCTTTC GCTTCCC   
+seq075                       -     70  2.88e-03 CTGAGGTGTG GACCAGTGTAC ACCGCGGAGA
+seq074                       -     36  2.88e-03 GTTGGATGTA GATTCGGATTT TCGATGACGT
+seq060                       +     49  2.88e-03 TTTATCACTT TCACCTTATGT TGCCGCAATG
+seq022                       -     83  2.88e-03    CGCTGGG GCATGCTTTGT GGAACGTTGT
+seq004                       -     10  2.88e-03 ATTATCACTG GACCATGGTGT TAGGAAATA 
+seq081                       +     50  3.19e-03 AGGTCTACCG GTTCTCGATTT GCATTCCTAC
+seq032                       -     78  3.19e-03 GGGCTCTCTA GCCGGCTGTCC ACAATTGCGC
+seq001                       +     58  3.19e-03 ACACGACCCT TAAGACTATAT CACTGATATC
+seq089                       -     18  3.51e-03 AGGAGATTTG TATCAGTATTA GTCTGCATTC
+seq088                       +     50  3.51e-03 ATCATCCACT ACTGCCTATAT GGCTGCACCA
+seq070                       +     36  3.51e-03 ATCAGCTTCA GTCGAGCATGT GCGCTAAAGT
+seq047                       -     50  3.51e-03 AAAAGCGGTG GATTGCCATTC CAGGAACCGG
+seq078                       -     76  3.87e-03 ACTATTGGTC GCCGTGTTTCT CAATACTGCC
+seq018                       +     36  3.87e-03 TAGCGGTTCA GCGCCCTATAA AAGCCGTAGG
+seq039                       +     64  4.24e-03 CGAGACAGGT ACTCAGGGTTT CTCTTTGTCA
+seq083                       -     14  4.65e-03 TGTGAGAGGG TCCGTCCATGT GAACGATGAC
+seq079                       -     37  4.65e-03 TAGATAGATT GCGCAGTTTCC ACTCTCGATT
+seq043                       +     45  4.65e-03 GGGTGCTCAC AATCGGTTTGT ACAAGCCTCT
+seq034                       -     32  4.65e-03 ACGTCATAGA GCCGATCGTTC CGGAAATAGA
+seq092                       +     35  5.09e-03 ATCCGAGGTC GAAGAGGAAGT GGTGCATATT
+seq058                       +      5  5.09e-03       GCCG GCTTGGTAATC CATGCCTTTC
+seq076                       +     53  5.55e-03 ACTAAAGAGG GCGCACGAAGC GCGTTATGTG
+seq045                       -     28  5.55e-03 ACATCGAATC ACGCAGGATAC TATCTGCTCT
+seq019                       -     56  5.55e-03 CAATGGGTTA GACGGCTAGAT GAAGTGTACC
+seq067                       -     30  6.05e-03 CGAACAAGTG ACCGACTATAA AGTGCTTGCA
+seq036                       -      7  6.05e-03 ATACGGCCGT GAGGGTCATCT GTAAAT    
+seq037                       -     12  6.59e-03 GACTACTCAT GCCGGGTGATC TGAGAATAAT
+seq020                       -      2  6.59e-03 AGTGAAAGGA GCGCTCTTTCT A         
+seq012                       -     11  6.59e-03 GCAACCTCGG GCCTCTTTTTT TCAGGACAGG
+seq010                       -     80  7.15e-03 CGTTCGGTAG ACAGTTGATGT TAATGGATGA
+seq007                       -     71  7.15e-03 TGCTGGAGGG GATCGGTAGCT CTAGACCGCA
+seq056                       +     54  7.75e-03 ATCGACTCAT GGAGGGGATTT CGCCTGAGTC
+seq033                       -     61  9.07e-03 GGGAGTCAAG GCTCTTCTTGC CAGTATCCAA
+seq049                       -     12  1.06e-02 AGGGCGCATT GACGACTAGAC CTGAACAGTG
+seq038                       -     62  1.31e-02 GACGTCAGCT TCGCGTGAATT TCGTGCCACT
+seq029                       -     51  1.31e-02 TCAGTTTACC TCCCTGGAAGT GAGAGCAACG
+seq013                       +     87  1.50e-02 TCAACCGCCA ACCGCCTGTGC TGG       
+seq093                       +     52  1.83e-02 GGGTACCATA GTAGCGTTTTC TCCGTAGCAC
+seq027                       -      6  2.07e-02 TTTCGAGCTC TCATATCATGC TGTTG     
+seq069                       +     69  2.61e-02 GGGGCCGCGC GATAGTGATAA GAAGGAGTTG
+seq042                       +     80  2.76e-02 CGAGGGCACG ACAAAGTTTGT GAGTGGGTCC
+seq068                       -     64  3.94e-02 AATGCCCCGT TCAGTTTAGAT TATAACAGCT
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+seq040                            2.1e-06  59_[+3]_30
+seq003                            6.4e-05  88_[+3]_1
+seq057                            7.9e-05  66_[-3]_23
+seq051                            9.5e-05  18_[-3]_71
+seq080                            0.00011  27_[-3]_62
+seq046                            0.00011  81_[-3]_8
+seq086                            0.00014  33_[+3]_56
+seq026                            0.00014  29_[-3]_60
+seq025                            0.00016  68_[-3]_21
+seq055                            0.00019  87_[+3]_2
+seq087                            0.00023  42_[+3]_47
+seq082                            0.00023  4_[+3]_85
+seq030                            0.00023  9_[-3]_80
+seq014                            0.00023  28_[+3]_61
+seq096                            0.00027  11_[+3]_78
+seq054                            0.00027  40_[-3]_49
+seq063                            0.00031  72_[-3]_17
+seq048                            0.00031  68_[-3]_21
+seq015                            0.00031  75_[-3]_14
+seq099                            0.00036  63_[+3]_26
+seq100                            0.00042  51_[-3]_38
+seq062                            0.00042  35_[-3]_54
+seq016                            0.00042  30_[+3]_59
+seq091                            0.00048  21_[+3]_68
+seq050                            0.00048  78_[+3]_11
+seq008                            0.00055  27_[-3]_62
+seq059                            0.00063  43_[-3]_46
+seq023                            0.00063  35_[+3]_54
+seq090                            0.00072  48_[+3]_41
+seq065                            0.00072  7_[-3]_82
+seq072                            0.00082  66_[-3]_23
+seq024                            0.00082  42_[-3]_47
+seq098                            0.00094  23_[+3]_66
+seq094                            0.00094  48_[-3]_41
+seq073                            0.00094  5_[+3]_84
+seq071                            0.00094  75_[-3]_14
+seq009                            0.00094  65_[+3]_24
+seq028                             0.0011  68_[+3]_21
+seq084                             0.0012  74_[-3]_15
+seq066                             0.0012  17_[+3]_72
+seq053                             0.0012  20_[+3]_69
+seq061                             0.0013  73_[-3]_16
+seq044                             0.0013  47_[+3]_42
+seq006                             0.0013  36_[+3]_53
+seq097                             0.0015  38_[-3]_51
+seq021                             0.0015  24_[+3]_65
+seq011                             0.0015  58_[+3]_31
+seq064                             0.0017  89_[-3]
+seq052                             0.0017  25_[+3]_64
+seq031                             0.0017  16_[+3]_73
+seq077                             0.0019  20_[-3]_69
+seq041                             0.0021  54_[+3]_35
+seq002                             0.0021  72_[+3]_17
+seq017                             0.0024  38_[-3]_51
+seq085                             0.0026  7_[+3]_82
+seq035                             0.0026  77_[+3]_12
+seq005                             0.0026  12_[+3]_77
+seq095                             0.0029  82_[+3]_7
+seq075                             0.0029  69_[-3]_20
+seq074                             0.0029  35_[-3]_54
+seq060                             0.0029  48_[+3]_41
+seq022                             0.0029  82_[-3]_7
+seq004                             0.0029  9_[-3]_80
+seq081                             0.0032  49_[+3]_40
+seq032                             0.0032  77_[-3]_12
+seq001                             0.0032  57_[+3]_32
+seq089                             0.0035  17_[-3]_72
+seq088                             0.0035  49_[+3]_40
+seq070                             0.0035  35_[+3]_54
+seq047                             0.0035  49_[-3]_40
+seq078                             0.0039  75_[-3]_14
+seq018                             0.0039  35_[+3]_54
+seq039                             0.0042  63_[+3]_26
+seq083                             0.0046  13_[-3]_76
+seq079                             0.0046  36_[-3]_53
+seq043                             0.0046  44_[+3]_45
+seq034                             0.0046  31_[-3]_58
+seq092                             0.0051  34_[+3]_55
+seq058                             0.0051  4_[+3]_85
+seq076                             0.0055  52_[+3]_37
+seq045                             0.0055  27_[-3]_62
+seq019                             0.0055  55_[-3]_34
+seq067                             0.0061  29_[-3]_60
+seq036                             0.0061  6_[-3]_83
+seq037                             0.0066  11_[-3]_78
+seq020                             0.0066  1_[-3]_88
+seq012                             0.0066  10_[-3]_79
+seq010                             0.0071  79_[-3]_10
+seq007                             0.0071  70_[-3]_19
+seq056                             0.0077  53_[+3]_36
+seq033                             0.0091  60_[-3]_29
+seq049                              0.011  11_[-3]_78
+seq038                              0.013  61_[-3]_28
+seq029                              0.013  50_[-3]_39
+seq013                              0.015  86_[+3]_3
+seq093                              0.018  51_[+3]_38
+seq027                              0.021  5_[-3]_84
+seq069                              0.026  68_[+3]_21
+seq042                              0.028  79_[+3]_10
+seq068                              0.039  63_[-3]_26
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF GCHSRBKATKY width=11 seqs=100
+seq040                   (   60) GCCGGGTATTT  1 
+seq003                   (   89) GCCGACTATAT  1 
+seq057                   (   67) GCTCGGCATGT  1 
+seq051                   (   19) GATCACGATTT  1 
+seq080                   (   28) GCTCGGTATTA  1 
+seq046                   (   82) GCAGAGTATAT  1 
+seq086                   (   34) GCTCCGTATTC  1 
+seq026                   (   30) GACCGGGATTC  1 
+seq025                   (   69) GCCCTGGATGT  1 
+seq055                   (   88) GCACATGATGT  1 
+seq087                   (   43) GCTGGCTATTA  1 
+seq082                   (    5) GAGCGTTATTT  1 
+seq030                   (   10) GCTGACTATCT  1 
+seq014                   (   29) GCCCAGTTTGT  1 
+seq096                   (   12) GAGGGCTATGT  1 
+seq054                   (   41) GCATGCTATTT  1 
+seq063                   (   73) TCTCGGGATTT  1 
+seq048                   (   69) GCGCGCGATGC  1 
+seq015                   (   76) GAAGACTATTC  1 
+seq099                   (   64) GCTGGGTATCC  1 
+seq100                   (   52) GAGGAGGATTT  1 
+seq062                   (   36) GCCCTGTATAC  1 
+seq016                   (   31) GATGATTATTC  1 
+seq091                   (   22) GCACCGCATTT  1 
+seq050                   (   79) GCATGGGATTT  1 
+seq008                   (   28) TCTGACTATGT  1 
+seq059                   (   44) GATCGCGATAC  1 
+seq023                   (   36) TCACAGGATTT  1 
+seq090                   (   49) GCTCCTCATTT  1 
+seq065                   (    8) GCTGGTCATAT  1 
+seq072                   (   67) GCTGAGTGTTC  1 
+seq024                   (   43) GCCCACCATTA  1 
+seq098                   (   24) GACCGGGATGA  1 
+seq094                   (   49) ACCCGCCATTT  1 
+seq073                   (    6) GACGTCTATGC  1 
+seq071                   (   76) GCAGGTTGTTT  1 
+seq009                   (   66) GCTCGTTTTAT  1 
+seq028                   (   69) GCTTGGCATGT  1 
+seq084                   (   75) GCCGTTGATAT  1 
+seq066                   (   18) GCGCAGTAATT  1 
+seq053                   (   21) GCCGGTGATGA  1 
+seq061                   (   74) GCACCGGATCT  1 
+seq044                   (   48) GCTCACTATCA  1 
+seq006                   (   37) GATCAGGATGA  1 
+seq097                   (   39) GCACGGGAAGT  1 
+seq021                   (   25) GTCGATTATTT  1 
+seq011                   (   59) TCTCGCTTTTT  1 
+seq064                   (   90) GCTCACTGTAC  1 
+seq052                   (   26) GTGCGCTATGT  1 
+seq031                   (   17) GAGGGCCATTC  1 
+seq077                   (   21) ACTCCGTATTC  1 
+seq041                   (   55) TACCACCATTT  1 
+seq002                   (   73) AACCGTTATTC  1 
+seq017                   (   39) GAACTCTTTTT  1 
+seq085                   (    8) GACAGTTATTT  1 
+seq035                   (   78) TCAGCGGATTT  1 
+seq005                   (   13) GACCGCGGTGC  1 
+seq095                   (   83) GACCGCCTTTC  1 
+seq075                   (   70) GACCAGTGTAC  1 
+seq074                   (   36) GATTCGGATTT  1 
+seq060                   (   49) TCACCTTATGT  1 
+seq022                   (   83) GCATGCTTTGT  1 
+seq004                   (   10) GACCATGGTGT  1 
+seq081                   (   50) GTTCTCGATTT  1 
+seq032                   (   78) GCCGGCTGTCC  1 
+seq001                   (   58) TAAGACTATAT  1 
+seq089                   (   18) TATCAGTATTA  1 
+seq088                   (   50) ACTGCCTATAT  1 
+seq070                   (   36) GTCGAGCATGT  1 
+seq047                   (   50) GATTGCCATTC  1 
+seq078                   (   76) GCCGTGTTTCT  1 
+seq018                   (   36) GCGCCCTATAA  1 
+seq039                   (   64) ACTCAGGGTTT  1 
+seq083                   (   14) TCCGTCCATGT  1 
+seq079                   (   37) GCGCAGTTTCC  1 
+seq043                   (   45) AATCGGTTTGT  1 
+seq034                   (   32) GCCGATCGTTC  1 
+seq092                   (   35) GAAGAGGAAGT  1 
+seq058                   (    5) GCTTGGTAATC  1 
+seq076                   (   53) GCGCACGAAGC  1 
+seq045                   (   28) ACGCAGGATAC  1 
+seq019                   (   56) GACGGCTAGAT  1 
+seq067                   (   30) ACCGACTATAA  1 
+seq036                   (    7) GAGGGTCATCT  1 
+seq037                   (   12) GCCGGGTGATC  1 
+seq020                   (    2) GCGCTCTTTCT  1 
+seq012                   (   11) GCCTCTTTTTT  1 
+seq010                   (   80) ACAGTTGATGT  1 
+seq007                   (   71) GATCGGTAGCT  1 
+seq056                   (   54) GGAGGGGATTT  1 
+seq033                   (   61) GCTCTTCTTGC  1 
+seq049                   (   12) GACGACTAGAC  1 
+seq038                   (   62) TCGCGTGAATT  1 
+seq029                   (   51) TCCCTGGAAGT  1 
+seq013                   (   87) ACCGCCTGTGC  1 
+seq093                   (   52) GTAGCGTTTTC  1 
+seq027                   (    6) TCATATCATGC  1 
+seq069                   (   69) GATAGTGATAA  1 
+seq042                   (   80) ACAAAGTTTGT  1 
+seq068                   (   64) TCAGTTTAGAT  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 11 n= 9000 bayes= 6.47573 E= 5.0e+056 
+  -120  -1329    160    -85 
+    30    135   -463   -233 
+   -20     37    -82     34 
+  -307    101     62   -149 
+    43    -93     69    -96 
+ -1329     54     73    -13 
+ -1329    -54     28    107 
+   157  -1329   -117    -85 
+  -166  -1329   -263    180 
+   -49   -131     23     77 
+  -120     28  -1329    123 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 11 nsites= 100 E= 5.0e+056 
+ 0.110000  0.000000  0.750000  0.140000 
+ 0.310000  0.630000  0.010000  0.050000 
+ 0.220000  0.320000  0.140000  0.320000 
+ 0.030000  0.500000  0.380000  0.090000 
+ 0.340000  0.130000  0.400000  0.130000 
+ 0.000000  0.360000  0.410000  0.230000 
+ 0.000000  0.170000  0.300000  0.530000 
+ 0.750000  0.000000  0.110000  0.140000 
+ 0.080000  0.000000  0.040000  0.880000 
+ 0.180000  0.100000  0.290000  0.430000 
+ 0.110000  0.300000  0.000000  0.590000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GCHSRBKATKY MEME-3 regular expression
+--------------------------------------------------------------------------------
+G[CA][CTA][CG][GA][GCT][TG]AT[TG][TC]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  8.56 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+seq001                           1.44e-02  16_[+1(6.76e-05)]_72
+seq002                           7.29e-05  8_[+1(5.96e-08)]_80
+seq003                           2.04e-02  88_[+3(6.38e-05)]_1
+seq004                           6.05e-06  78_[+1(5.96e-08)]_10
+seq005                           2.80e-05  71_[+1(5.96e-08)]_17
+seq006                           4.05e-01  100
+seq007                           2.28e-01  100
+seq008                           7.06e-02  100
+seq009                           4.12e-01  100
+seq010                           2.28e-04  56_[+1(5.96e-08)]_32
+seq011                           5.68e-05  73_[+1(5.96e-08)]_15
+seq012                           1.63e-01  100
+seq013                           5.65e-01  100
+seq014                           2.27e-01  100
+seq015                           2.21e-01  100
+seq016                           9.25e-03  100
+seq017                           1.51e-04  62_[+1(5.96e-08)]_26
+seq018                           7.31e-05  68_[+1(5.96e-08)]_20
+seq019                           6.15e-05  17_[+1(5.96e-08)]_71
+seq020                           2.42e-04  31_[+1(5.96e-08)]_57
+seq021                           1.25e-04  41_[+1(5.96e-08)]_47
+seq022                           1.37e-01  100
+seq023                           1.11e-04  6_[+1(5.96e-08)]_82
+seq024                           4.50e-05  10_[+1(5.96e-08)]_78
+seq025                           5.10e-02  100
+seq026                           1.70e-05  9_[+1(5.96e-08)]_79
+seq027                           4.61e-02  42_[-2(9.10e-05)]_50
+seq028                           2.27e-05  84_[+1(5.96e-08)]_4
+seq029                           5.03e-04  68_[+1(5.96e-08)]_20
+seq030                           3.29e-05  88_[+1(5.96e-08)]
+seq031                           1.57e-04  60_[+1(5.96e-08)]_28
+seq032                           2.87e-01  100
+seq033                           2.02e-05  5_[+1(5.96e-08)]_20_[+2(9.10e-05)]_\
+    55
+seq034                           1.86e-04  46_[+1(5.96e-08)]_42
+seq035                           1.78e-01  100
+seq036                           1.38e-04  54_[+1(5.96e-08)]_3_[-1(7.48e-05)]_\
+    19
+seq037                           2.32e-04  35_[+1(5.96e-08)]_53
+seq038                           3.26e-04  75_[+1(5.96e-08)]_13
+seq039                           2.01e-05  44_[+1(5.96e-08)]_44
+seq040                           2.87e-07  59_[+3(2.15e-06)]_[+1(5.96e-08)]_18
+seq041                           5.41e-01  100
+seq042                           5.74e-04  52_[+1(5.96e-08)]_36
+seq043                           3.97e-01  100
+seq044                           2.21e-01  100
+seq045                           9.57e-02  69_[+1(5.97e-05)]_19
+seq046                           4.20e-02  100
+seq047                           1.83e-04  21_[+1(5.96e-08)]_67
+seq048                           3.25e-05  85_[+1(5.96e-08)]_3
+seq049                           1.93e-01  100
+seq050                           6.01e-05  33_[+1(5.96e-08)]_55
+seq051                           2.77e-02  18_[-3(9.52e-05)]_71
+seq052                           1.34e-01  100
+seq053                           1.31e-01  100
+seq054                           8.88e-02  100
+seq055                           6.06e-02  100
+seq056                           1.77e-04  36_[+1(5.96e-08)]_52
+seq057                           1.93e-06  35_[+1(5.96e-08)]_19_[-3(7.92e-05)]_\
+    23
+seq058                           1.62e-04  77_[+1(5.96e-08)]_11
+seq059                           1.52e-01  100
+seq060                           5.41e-02  100
+seq061                           1.72e-04  44_[+1(5.96e-08)]_44
+seq062                           1.46e-01  100
+seq063                           2.02e-01  100
+seq064                           7.12e-05  57_[+1(5.96e-08)]_31
+seq065                           6.21e-02  100
+seq066                           2.91e-01  100
+seq067                           2.32e-04  50_[+1(5.96e-08)]_38
+seq068                           9.47e-01  100
+seq069                           1.23e-01  100
+seq070                           1.01e-01  100
+seq071                           6.60e-05  10_[+1(5.96e-08)]_78
+seq072                           1.74e-01  100
+seq073                           9.37e-05  79_[+1(5.96e-08)]_9
+seq074                           1.97e-04  23_[+1(5.96e-08)]_65
+seq075                           2.28e-01  100
+seq076                           5.54e-02  100
+seq077                           8.59e-05  44_[+1(5.96e-08)]_44
+seq078                           1.50e-02  40_[+1(4.73e-05)]_48
+seq079                           4.74e-01  100
+seq080                           8.38e-06  49_[+1(5.96e-08)]_39
+seq081                           7.63e-01  100
+seq082                           1.08e-02  100
+seq083                           5.08e-05  70_[+1(5.96e-08)]_18
+seq084                           1.26e-04  16_[+1(5.96e-08)]_72
+seq085                           1.17e-04  79_[+1(5.96e-08)]_9
+seq086                           4.01e-06  1_[+1(5.96e-08)]_87
+seq087                           4.69e-05  73_[+1(5.96e-08)]_15
+seq088                           5.92e-01  100
+seq089                           1.83e-04  37_[+1(5.96e-08)]_51
+seq090                           8.67e-05  4_[+1(5.96e-08)]_84
+seq091                           1.92e-02  75_[-1(9.01e-05)]_13
+seq092                           4.14e-04  77_[+1(5.96e-08)]_11
+seq093                           8.91e-01  100
+seq094                           1.34e-02  29_[-2(1.53e-05)]_63
+seq095                           2.79e-04  22_[+1(5.96e-08)]_66
+seq096                           1.11e-01  100
+seq097                           5.68e-05  63_[+1(5.96e-08)]_25
+seq098                           3.90e-05  11_[+1(5.96e-08)]_77
+seq099                           1.23e-01  100
+seq100                           2.09e-01  100
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (3) found.
+********************************************************************************
+
+CPU: noble-meme.grid.gs.washington.edu
+
+********************************************************************************
